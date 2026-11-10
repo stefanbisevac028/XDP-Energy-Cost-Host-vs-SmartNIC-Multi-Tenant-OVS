@@ -1,0 +1,7 @@
+
+ Performance counter stats for 'system wide':
+
+          1,388.53 Joules power/energy-pkg/                                                     
+
+      30.001741689 seconds time elapsed
+

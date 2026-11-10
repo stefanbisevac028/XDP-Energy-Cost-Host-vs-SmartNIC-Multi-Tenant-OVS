@@ -1,0 +1,8 @@
+Warning: 'bpftool prog load [...] dev <ifname>' syntax is deprecated.
+Going further, please use 'offload_dev <ifname>' to offload program to device.
+For applications using XDP hints only, use 'xdpmeta_dev <ifname>'.
+libbpf: Error in bpf_create_map_xattr(tenant_map):ERROR: strerror_r(-524)=22(-524). Retrying without BTF.
+libbpf: Error in bpf_create_map_xattr(tenant_stats):ERROR: strerror_r(-524)=22(-524). Retrying without BTF.
+libbpf: Error in bpf_create_map_xattr(tenant_policy):ERROR: strerror_r(-524)=22(-524). Retrying without BTF.
+354: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-system state UP mode DEFAULT group default qlen 1000
+    prog/xdp id 14305 

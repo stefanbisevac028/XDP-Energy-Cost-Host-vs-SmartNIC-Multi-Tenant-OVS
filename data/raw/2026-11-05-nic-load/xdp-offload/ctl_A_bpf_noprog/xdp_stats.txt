@@ -1,0 +1,28 @@
+### fw_1g_1518 1793915372.260515732
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_2g5_1518 1793915465.369507315
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_5g_1518 1793915561.568169894
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_5g5_1518 1793915657.315528412
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_64b_500k 1793915750.893915719
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_3t_1518 1793915878.317819093
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'
+### fw_3t_64b 1793916116.327965413
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+TypeError: string indices must be integers, not 'str'

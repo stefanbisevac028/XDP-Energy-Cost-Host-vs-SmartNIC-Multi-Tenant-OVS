@@ -1,0 +1,109 @@
+/home/stefan/server-lab/mpc-host-smartnic-new/infra/../firmware/fw-common.sh: line 14: /home/stefan/server-lab/mpc-host-smartnic-new/firmware/irq-affinity-before.txt: No such file or directory
+[1;34m[*][0m tier0: kontejner ovs-tier0 (br-tier0 + enp5s0np0)...
+[1;32m[+][0m tier0 radi
+[1;34m[*][0m tier1: kontejner ovs-1 (br0-1, servisi: svc1:10.10.1.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-2 (br0-2, servisi: svc2:10.10.2.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-3 (br0-3, servisi: svc3:10.10.3.101/24)...
+[1;34m[*][0m Cekam da se tier1 povezu na tier0...
+[1;32m[+][0m ovs-1 povezan (t0-ovs-1 <-> uplink0)
+[1;32m[+][0m ovs-2 povezan (t0-ovs-2 <-> uplink0)
+[1;32m[+][0m ovs-3 povezan (t0-ovs-3 <-> uplink0)
+[1;32m[+][0m Setup zavrsen.
+--- tier0 br-tier0
+   enp5s0np0
+   t0-ovs-1
+   t0-ovs-2
+   t0-ovs-3
+Sledeci korak: ../3\ -\ Start\ Lab/start.sh
+[1;34m[*][0m [svc1] pokrecem (10.10.1.101 na ovs-1)...
+[1;34m[*][0m [svc2] pokrecem (10.10.2.101 na ovs-2)...
+[1;34m[*][0m [svc3] pokrecem (10.10.3.101 na ovs-3)...
+[1;34m[*][0m Cekam da agenti povezu servise...
+[1;32m[+][0m [svc1] povezan (10.10.1.101)
+[1;32m[+][0m [svc2] povezan (10.10.2.101)
+[1;32m[+][0m [svc3] povezan (10.10.3.101)
+
+================ Server lab ================
+Servis   IP              tier1    Pristup
+svc1     10.10.1.101     ovs-1    docker exec -it svc1 bash
+svc2     10.10.2.101     ovs-2    docker exec -it svc2 bash
+svc3     10.10.3.101     ovs-3    docker exec -it svc3 bash
+
+Servis komanda:   iperf3 -s   (image nicolaka/netshoot:latest)
+tier1 OvS:        docker exec ovs-1 ovs-vsctl show
+Pravila:          ../2\ -\ Setup\ Lab/flows.sh show
+Logovi agenta:    docker logs -f ovs-1
+Status:           ./status.sh
+Zaustavljanje:    ./stop.sh      Brisanje: ./delete.sh
+[1;34m[*][0m tier0: kontejner ovs-tier0 (br-tier0 + enp5s0np0)...
+[1;32m[+][0m tier0 radi
+[1;34m[*][0m tier1: kontejner ovs-1 (br0-1, servisi: svc1:10.10.1.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-2 (br0-2, servisi: svc2:10.10.2.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-3 (br0-3, servisi: svc3:10.10.3.101/24)...
+[1;34m[*][0m Cekam da se tier1 povezu na tier0...
+[1;32m[+][0m ovs-1 povezan (t0-ovs-1 <-> uplink0)
+[1;32m[+][0m ovs-2 povezan (t0-ovs-2 <-> uplink0)
+[1;32m[+][0m ovs-3 povezan (t0-ovs-3 <-> uplink0)
+[1;32m[+][0m Setup zavrsen.
+--- tier0 br-tier0
+   enp5s0np0
+   t0-ovs-1
+   t0-ovs-2
+   t0-ovs-3
+Sledeci korak: ../3\ -\ Start\ Lab/start.sh
+[1;34m[*][0m [svc1] pokrecem (10.10.1.101 na ovs-1)...
+[1;34m[*][0m [svc2] pokrecem (10.10.2.101 na ovs-2)...
+[1;34m[*][0m [svc3] pokrecem (10.10.3.101 na ovs-3)...
+[1;34m[*][0m Cekam da agenti povezu servise...
+[1;32m[+][0m [svc1] povezan (10.10.1.101)
+[1;32m[+][0m [svc2] povezan (10.10.2.101)
+[1;32m[+][0m [svc3] povezan (10.10.3.101)
+
+================ Server lab ================
+Servis   IP              tier1    Pristup
+svc1     10.10.1.101     ovs-1    docker exec -it svc1 bash
+svc2     10.10.2.101     ovs-2    docker exec -it svc2 bash
+svc3     10.10.3.101     ovs-3    docker exec -it svc3 bash
+
+Servis komanda:   iperf3 -s   (image nicolaka/netshoot:latest)
+tier1 OvS:        docker exec ovs-1 ovs-vsctl show
+Pravila:          ../2\ -\ Setup\ Lab/flows.sh show
+Logovi agenta:    docker logs -f ovs-1
+Status:           ./status.sh
+Zaustavljanje:    ./stop.sh      Brisanje: ./delete.sh
+[1;34m[*][0m tier0: kontejner ovs-tier0 (br-tier0 + enp5s0np0)...
+[1;32m[+][0m tier0 radi
+[1;34m[*][0m tier1: kontejner ovs-1 (br0-1, servisi: svc1:10.10.1.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-2 (br0-2, servisi: svc2:10.10.2.101/24)...
+[1;34m[*][0m tier1: kontejner ovs-3 (br0-3, servisi: svc3:10.10.3.101/24)...
+[1;34m[*][0m Cekam da se tier1 povezu na tier0...
+[1;32m[+][0m ovs-1 povezan (t0-ovs-1 <-> uplink0)
+[1;32m[+][0m ovs-2 povezan (t0-ovs-2 <-> uplink0)
+[1;32m[+][0m ovs-3 povezan (t0-ovs-3 <-> uplink0)
+[1;32m[+][0m Setup zavrsen.
+--- tier0 br-tier0
+   enp5s0np0
+   t0-ovs-1
+   t0-ovs-2
+   t0-ovs-3
+Sledeci korak: ../3\ -\ Start\ Lab/start.sh
+[1;34m[*][0m [svc1] pokrecem (10.10.1.101 na ovs-1)...
+[1;34m[*][0m [svc2] pokrecem (10.10.2.101 na ovs-2)...
+[1;34m[*][0m [svc3] pokrecem (10.10.3.101 na ovs-3)...
+[1;34m[*][0m Cekam da agenti povezu servise...
+[1;32m[+][0m [svc1] povezan (10.10.1.101)
+[1;32m[+][0m [svc2] povezan (10.10.2.101)
+[1;32m[+][0m [svc3] povezan (10.10.3.101)
+
+================ Server lab ================
+Servis   IP              tier1    Pristup
+svc1     10.10.1.101     ovs-1    docker exec -it svc1 bash
+svc2     10.10.2.101     ovs-2    docker exec -it svc2 bash
+svc3     10.10.3.101     ovs-3    docker exec -it svc3 bash
+
+Servis komanda:   iperf3 -s   (image nicolaka/netshoot:latest)
+tier1 OvS:        docker exec ovs-1 ovs-vsctl show
+Pravila:          ../2\ -\ Setup\ Lab/flows.sh show
+Logovi agenta:    docker logs -f ovs-1
+Status:           ./status.sh
+Zaustavljanje:    ./stop.sh      Brisanje: ./delete.sh

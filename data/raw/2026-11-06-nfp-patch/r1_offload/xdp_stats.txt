@@ -1,0 +1,3 @@
+tenant 1 pass_pkts 107717693 pass_bytes 119464283316 drop_pkts 0 drop_bytes 0
+tenant 2 pass_pkts 8547447 pass_bytes 12940834758 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 8547447 pass_bytes 12940834758 drop_pkts 0 drop_bytes 0

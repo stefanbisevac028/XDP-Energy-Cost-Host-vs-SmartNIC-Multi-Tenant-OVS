@@ -1,0 +1,1190 @@
+### r1_A_25_1518 Sat Nov  7 12:56:10 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1651        5050           1        1563        6232
+enp5s0np0(207) generic id 12546
+### r1_B_25_1518 Sat Nov  7 12:58:12 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1748        4952           1        1563        6135
+enp5s0np0(207) driver id 12553
+### r1_B_90_64 Sat Nov  7 01:00:15 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1791        4908           1        1564        6092
+enp5s0np0(207) driver id 12560
+### r1_B_100_64 Sat Nov  7 01:02:19 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1792        4907           1        1564        6091
+enp5s0np0(207) driver id 12567
+### r1_A_90_1518 Sat Nov  7 01:03:50 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1683        5016           1        1564        6200
+enp5s0np0(207) generic id 12574
+### r1_B_25_64 Sat Nov  7 01:05:53 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1759        4939           1        1565        6124
+enp5s0np0(207) driver id 12581
+### r1_A_50_64 Sat Nov  7 01:07:58 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1671        5027           1        1565        6212
+enp5s0np0(207) generic id 12588
+### r1_none_na_1518 Sat Nov  7 01:10:02 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1656        5042           1        1566        6227
+
+### r1_A_0_64 Sat Nov  7 01:12:03 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1666        5031           1        1566        6217
+enp5s0np0(207) generic id 12595
+### r1_B_90_1518 Sat Nov  7 01:14:11 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1738        4959           1        1566        6145
+enp5s0np0(207) driver id 12602
+### r1_B_100_1518 Sat Nov  7 01:16:13 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1775        4921           1        1567        6107
+enp5s0np0(207) driver id 12609
+### r1_A_100_1518 Sat Nov  7 01:17:44 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1681        5015           1        1567        6202
+enp5s0np0(207) generic id 12616
+### r1_A_90_64 Sat Nov  7 01:19:15 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1655        5041           1        1567        6228
+enp5s0np0(207) generic id 12623
+### r1_B_50_1518 Sat Nov  7 01:21:23 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1738        4958           1        1568        6145
+enp5s0np0(207) driver id 12630
+### r1_A_100_64 Sat Nov  7 01:23:24 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1668        5027           1        1568        6215
+enp5s0np0(207) generic id 12637
+### r1_B_0_64 Sat Nov  7 01:24:57 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1754        4941           1        1568        6129
+enp5s0np0(207) driver id 12644
+### r1_A_25_64 Sat Nov  7 01:27:05 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1655        5040           1        1569        6228
+enp5s0np0(207) generic id 12651
+### posle_patched Sat Nov  7 01:29:59 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1613        5079           1        1571        6270
+
+### r1_C_25_64 Sat Nov  7 01:30:00 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1658        5035           1        1571        6225
+enp5s0np0(221) offload id 12685
+### r1_C_50_1518 Sat Nov  7 01:32:07 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1659        5033           1        1571        6223
+enp5s0np0(221) offload id 12692
+### r1_C_90_64 Sat Nov  7 01:34:08 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1662        5030           1        1571        6221
+enp5s0np0(221) offload id 12699
+### r1_C_25_1518 Sat Nov  7 01:36:16 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1658        5034           1        1572        6225
+enp5s0np0(221) offload id 12706
+### r1_C_100_64 Sat Nov  7 01:38:17 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1661        5031           1        1572        6222
+enp5s0np0(221) offload id 12713
+### r1_C_100_1518 Sat Nov  7 01:39:49 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1658        5033           1        1572        6225
+enp5s0np0(221) offload id 12720
+### r1_C_50_64 Sat Nov  7 01:41:21 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1669        5022           1        1573        6214
+enp5s0np0(221) offload id 12727
+### r1_C_90_1518 Sat Nov  7 01:43:28 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1645        5045           1        1573        6238
+enp5s0np0(221) offload id 12734
+### r1_C_0_64 Sat Nov  7 01:45:29 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1673        5017           1        1574        6210
+enp5s0np0(221) offload id 12741
+### r1_C_0_1518 Sat Nov  7 01:47:36 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1672        5017           1        1574        6211
+enp5s0np0(221) offload id 12748
+### original Sat Nov  7 01:50:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1623        5064           1        1576        6260
+
+### r1_B_0_1518 Sat Nov  7 01:50:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1746        4941           1        1576        6137
+enp5s0np0(229) driver id 12782
+### r1_B_50_64 Sat Nov  7 01:52:44 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1772        4915           1        1577        6111
+enp5s0np0(229) driver id 12789
+### r1_A_0_1518 Sat Nov  7 01:54:51 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1684        5002           1        1577        6199
+enp5s0np0(229) generic id 12796
+### r1_A_50_1518 Sat Nov  7 01:56:52 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1645        5041           1        1577        6238
+enp5s0np0(229) generic id 12803
+### r1_none_na_64 Sat Nov  7 01:58:53 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1639        5047           1        1578        6244
+
+### r2_A_25_64 Sat Nov  7 02:01:00 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1659        5026           1        1578        6224
+enp5s0np0(229) generic id 12810
+### r2_B_100_1518 Sat Nov  7 02:03:07 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1732        4953           1        1578        6151
+enp5s0np0(229) driver id 12817
+### r2_B_100_64 Sat Nov  7 02:04:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1762        4923           1        1579        6121
+enp5s0np0(229) driver id 12824
+### r2_A_0_64 Sat Nov  7 02:06:13 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1665        5020           1        1579        6218
+enp5s0np0(229) generic id 12831
+### r2_B_25_1518 Sat Nov  7 02:08:21 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1742        4942           1        1580        6141
+enp5s0np0(229) driver id 12838
+### r2_B_25_64 Sat Nov  7 02:10:24 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1761        4923           1        1580        6122
+enp5s0np0(229) driver id 12845
+### r2_B_0_1518 Sat Nov  7 02:12:31 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1785        4898           1        1580        6098
+enp5s0np0(229) driver id 12852
+### r2_none_na_1518 Sat Nov  7 02:14:32 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1669        5014           1        1581        6214
+
+### r2_A_50_1518 Sat Nov  7 02:16:34 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1666        5016           1        1581        6216
+enp5s0np0(229) generic id 12859
+### r2_none_na_64 Sat Nov  7 02:18:35 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1636        5046           1        1581        6247
+
+### r2_A_100_64 Sat Nov  7 02:20:43 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1651        5031           1        1582        6232
+enp5s0np0(229) generic id 12866
+### r2_A_90_64 Sat Nov  7 02:22:15 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1674        5008           1        1582        6209
+enp5s0np0(229) generic id 12873
+### r2_A_100_1518 Sat Nov  7 02:24:22 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1649        5032           1        1582        6234
+enp5s0np0(229) generic id 12880
+### r2_A_0_1518 Sat Nov  7 02:25:53 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1644        5037           1        1583        6239
+enp5s0np0(229) generic id 12887
+### r2_B_90_1518 Sat Nov  7 02:27:55 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1737        4944           1        1583        6146
+enp5s0np0(229) driver id 12894
+### r2_A_90_1518 Sat Nov  7 02:29:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1653        5028           1        1583        6230
+enp5s0np0(229) generic id 12901
+### r2_B_50_64 Sat Nov  7 02:31:58 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1784        4895           1        1584        6098
+enp5s0np0(229) driver id 12908
+### r2_A_25_1518 Sat Nov  7 02:34:05 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1650        5030           1        1584        6233
+enp5s0np0(229) generic id 12915
+### r2_A_50_64 Sat Nov  7 02:36:07 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1655        5024           1        1585        6228
+enp5s0np0(229) generic id 12922
+### posle_patched Sat Nov  7 02:39:01 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1618        5059           1        1587        6265
+
+### r2_C_90_1518 Sat Nov  7 02:39:02 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1652        5025           1        1587        6231
+enp5s0np0(240) offload id 12956
+### r2_C_0_64 Sat Nov  7 02:41:03 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1655        5022           1        1587        6228
+enp5s0np0(240) offload id 12963
+### r2_C_90_64 Sat Nov  7 02:43:11 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1642        5034           1        1588        6240
+enp5s0np0(240) offload id 12970
+### r2_C_0_1518 Sat Nov  7 02:45:20 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1657        5019           1        1588        6226
+enp5s0np0(240) offload id 12977
+### r2_C_100_1518 Sat Nov  7 02:47:21 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1633        5042           1        1588        6250
+enp5s0np0(240) offload id 12984
+### r2_C_50_64 Sat Nov  7 02:48:53 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1654        5021           1        1589        6229
+enp5s0np0(240) offload id 12991
+### r2_C_25_64 Sat Nov  7 02:51:01 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1650        5024           1        1589        6232
+enp5s0np0(240) offload id 12998
+### r2_C_50_1518 Sat Nov  7 02:53:09 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1631        5044           1        1589        6252
+enp5s0np0(240) offload id 13005
+### r2_C_25_1518 Sat Nov  7 02:55:10 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1659        5016           1        1589        6224
+enp5s0np0(240) offload id 13012
+### r2_C_100_64 Sat Nov  7 02:57:12 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1656        5018           1        1590        6227
+enp5s0np0(240) offload id 13019
+### original Sat Nov  7 02:59:47 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1628        5043           1        1592        6254
+
+### r2_B_0_64 Sat Nov  7 02:59:48 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1738        4934           1        1592        6145
+enp5s0np0(248) driver id 13053
+### r2_B_90_64 Sat Nov  7 03:01:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1737        4934           1        1592        6145
+enp5s0np0(248) driver id 13060
+### r2_B_50_1518 Sat Nov  7 03:04:04 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1762        4909           1        1593        6121
+enp5s0np0(248) driver id 13067
+### r3_A_100_1518 Sat Nov  7 03:06:06 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1677        4994           1        1593        6206
+enp5s0np0(248) generic id 13074
+### r3_B_0_1518 Sat Nov  7 03:07:38 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1760        4911           1        1594        6123
+enp5s0np0(248) driver id 13081
+### r3_A_0_64 Sat Nov  7 03:09:39 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1683        4987           1        1594        6200
+enp5s0np0(248) generic id 13088
+### r3_B_100_64 Sat Nov  7 03:11:47 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1753        4917           1        1594        6130
+enp5s0np0(248) driver id 13095
+### r3_A_0_1518 Sat Nov  7 03:13:18 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1682        4988           1        1594        6201
+enp5s0np0(248) generic id 13102
+### r3_B_0_64 Sat Nov  7 03:15:19 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1749        4920           1        1595        6134
+enp5s0np0(248) driver id 13109
+### r3_A_25_1518 Sat Nov  7 03:17:27 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1677        4991           1        1595        6205
+enp5s0np0(248) generic id 13116
+### r3_A_90_64 Sat Nov  7 03:19:28 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1665        5004           1        1596        6218
+enp5s0np0(248) generic id 13123
+### r3_A_90_1518 Sat Nov  7 03:21:37 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1633        5036           1        1596        6250
+enp5s0np0(248) generic id 13130
+### r3_B_90_1518 Sat Nov  7 03:23:38 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1756        4911           1        1596        6127
+enp5s0np0(248) driver id 13137
+### posle_patched Sat Nov  7 03:26:27 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1610        5056           1        1598        6273
+
+### r3_C_90_1518 Sat Nov  7 03:26:27 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1655        5011           1        1598        6228
+enp5s0np0(259) offload id 13171
+### r3_C_50_64 Sat Nov  7 03:28:28 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1645        5021           1        1599        6238
+enp5s0np0(259) offload id 13178
+### r3_C_100_64 Sat Nov  7 03:30:36 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1648        5017           1        1599        6235
+enp5s0np0(259) offload id 13185
+### r3_C_90_64 Sat Nov  7 03:32:08 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1657        5008           1        1599        6226
+enp5s0np0(259) offload id 13192
+### r3_C_50_1518 Sat Nov  7 03:34:15 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1639        5026           1        1600        6244
+enp5s0np0(259) offload id 13199
+### r3_C_0_64 Sat Nov  7 03:36:17 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1661        5004           1        1600        6222
+enp5s0np0(259) offload id 13206
+### r3_C_25_1518 Sat Nov  7 03:38:24 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1658        5006           1        1600        6225
+enp5s0np0(259) offload id 13213
+### r3_C_0_1518 Sat Nov  7 03:40:25 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1645        5018           1        1601        6237
+enp5s0np0(259) offload id 13220
+### r3_C_100_1518 Sat Nov  7 03:42:27 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1660        5003           1        1601        6223
+enp5s0np0(259) offload id 13227
+### r3_C_25_64 Sat Nov  7 03:43:58 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1673        4990           1        1601        6210
+enp5s0np0(259) offload id 13234
+### original Sat Nov  7 03:47:09 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1634        5027           1        1604        6249
+
+### r3_none_na_64 Sat Nov  7 03:47:09 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1637        5024           1        1604        6246
+
+### r3_A_25_64 Sat Nov  7 03:49:16 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1670        4991           1        1604        6213
+enp5s0np0(267) generic id 13268
+### r3_B_90_64 Sat Nov  7 03:51:24 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1763        4897           1        1604        6120
+enp5s0np0(267) driver id 13275
+### r3_none_na_1518 Sat Nov  7 03:53:32 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1680        4980           1        1605        6203
+
+### r3_A_50_1518 Sat Nov  7 03:55:32 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1662        4998           1        1605        6221
+enp5s0np0(267) generic id 13282
+### r3_B_50_1518 Sat Nov  7 03:57:34 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1757        4902           1        1606        6126
+enp5s0np0(267) driver id 13289
+### r3_B_100_1518 Sat Nov  7 03:59:36 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1788        4871           1        1606        6095
+enp5s0np0(267) driver id 13296
+### r3_B_25_1518 Sat Nov  7 04:01:07 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1787        4872           1        1606        6096
+enp5s0np0(267) driver id 13303
+### r3_A_50_64 Sat Nov  7 04:03:08 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1688        4971           1        1606        6195
+enp5s0np0(267) generic id 13310
+### r3_A_100_64 Sat Nov  7 04:05:16 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1664        4994           1        1607        6219
+enp5s0np0(267) generic id 13317
+### r3_B_50_64 Sat Nov  7 04:06:48 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1760        4898           1        1607        6123
+enp5s0np0(267) driver id 13324
+### r3_B_25_64 Sat Nov  7 04:08:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1781        4876           1        1608        6102
+enp5s0np0(267) driver id 13331
+### r4_B_100_1518 Sat Nov  7 04:11:04 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1797        4860           1        1608        6086
+enp5s0np0(267) driver id 13338
+### r4_B_25_64 Sat Nov  7 04:12:37 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1775        4881           1        1608        6107
+enp5s0np0(267) driver id 13345
+### r4_B_100_64 Sat Nov  7 04:14:44 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1775        4881           1        1609        6108
+enp5s0np0(267) driver id 13352
+### posle_patched Sat Nov  7 04:17:04 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1615        5039           1        1611        6268
+
+### r4_C_50_64 Sat Nov  7 04:17:05 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1661        4992           1        1611        6221
+enp5s0np0(278) offload id 13386
+### r4_C_0_1518 Sat Nov  7 04:19:09 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1644        5009           1        1611        6239
+enp5s0np0(278) offload id 13393
+### r4_C_90_64 Sat Nov  7 04:21:12 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1659        4994           1        1612        6224
+enp5s0np0(278) offload id 13400
+### r4_C_25_64 Sat Nov  7 04:23:19 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1650        5003           1        1612        6233
+enp5s0np0(278) offload id 13407
+### r4_C_100_1518 Sat Nov  7 04:25:24 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1672        4980           1        1612        6211
+enp5s0np0(278) offload id 13414
+### r4_C_50_1518 Sat Nov  7 04:26:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1655        4997           1        1613        6228
+enp5s0np0(278) offload id 13421
+### r4_C_90_1518 Sat Nov  7 04:28:57 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1671        4981           1        1613        6212
+enp5s0np0(278) offload id 13428
+### r4_C_0_64 Sat Nov  7 04:30:58 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1657        4995           1        1613        6226
+enp5s0np0(278) offload id 13435
+### r4_C_100_64 Sat Nov  7 04:33:03 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1657        4994           1        1614        6226
+enp5s0np0(278) offload id 13442
+### r4_C_25_1518 Sat Nov  7 04:34:36 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1661        4990           1        1614        6222
+enp5s0np0(278) offload id 13449
+### original Sat Nov  7 04:37:40 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1625        5023           1        1616        6258
+
+### r4_A_90_1518 Sat Nov  7 04:37:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1663        4985           1        1616        6220
+enp5s0np0(286) generic id 13483
+### r4_B_0_1518 Sat Nov  7 04:39:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1763        4886           1        1617        6120
+enp5s0np0(286) driver id 13490
+### r4_A_50_64 Sat Nov  7 04:41:42 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1665        4983           1        1617        6218
+enp5s0np0(286) generic id 13497
+### r4_A_25_1518 Sat Nov  7 04:43:47 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1670        4978           1        1617        6213
+enp5s0np0(286) generic id 13504
+### r4_none_na_64 Sat Nov  7 04:45:47 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1645        5002           1        1618        6238
+
+### r4_B_25_1518 Sat Nov  7 04:47:55 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1760        4887           1        1618        6123
+enp5s0np0(286) driver id 13511
+### r4_A_90_64 Sat Nov  7 04:49:55 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1670        4977           1        1618        6213
+enp5s0np0(286) generic id 13518
+### r4_A_0_1518 Sat Nov  7 04:52:02 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1664        4982           1        1619        6219
+enp5s0np0(286) generic id 13525
+### r4_A_100_64 Sat Nov  7 04:54:03 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1663        4983           1        1619        6220
+enp5s0np0(286) generic id 13532
+### r4_none_na_1518 Sat Nov  7 04:55:34 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1638        5007           1        1619        6245
+
+### r4_A_100_1518 Sat Nov  7 04:57:34 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1664        4981           1        1620        6219
+enp5s0np0(286) generic id 13539
+### r4_A_25_64 Sat Nov  7 04:59:06 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1659        4986           1        1620        6224
+enp5s0np0(286) generic id 13546
+### r4_B_90_1518 Sat Nov  7 05:01:12 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1766        4878           1        1620        6117
+enp5s0np0(286) driver id 13553
+### r4_A_50_1518 Sat Nov  7 05:03:13 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1687        4958           1        1621        6196
+enp5s0np0(286) generic id 13560
+### r4_B_50_1518 Sat Nov  7 05:05:14 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1748        4896           1        1621        6135
+enp5s0np0(286) driver id 13567
+### r4_B_50_64 Sat Nov  7 05:07:15 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1774        4870           1        1622        6109
+enp5s0np0(286) driver id 13574
+### r4_B_90_64 Sat Nov  7 05:09:22 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1768        4875           1        1622        6114
+enp5s0np0(286) driver id 13581
+### r4_A_0_64 Sat Nov  7 05:11:28 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1670        4973           1        1622        6213
+enp5s0np0(286) generic id 13588
+### r4_B_0_64 Sat Nov  7 05:13:35 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1748        4895           1        1623        6135
+enp5s0np0(286) driver id 13595
+### r5_A_25_1518 Sat Nov  7 05:15:41 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1681        4962           1        1623        6202
+enp5s0np0(286) generic id 13602
+### r5_B_90_1518 Sat Nov  7 05:17:42 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1755        4887           1        1623        6128
+enp5s0np0(286) driver id 13609
+### r5_A_100_1518 Sat Nov  7 05:19:42 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1682        4960           1        1624        6201
+enp5s0np0(286) generic id 13616
+### r5_B_100_1518 Sat Nov  7 05:21:14 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1762        4879           1        1624        6121
+enp5s0np0(286) driver id 13623
+### r5_A_50_1518 Sat Nov  7 05:22:46 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1660        4981           1        1625        6223
+enp5s0np0(286) generic id 13630
+### r5_B_25_1518 Sat Nov  7 05:24:48 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1748        4892           1        1625        6135
+enp5s0np0(286) driver id 13637
+### r5_A_0_1518 Sat Nov  7 05:26:49 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1681        4959           1        1625        6202
+enp5s0np0(286) generic id 13644
+### r5_A_90_1518 Sat Nov  7 05:28:49 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1657        4982           1        1625        6226
+enp5s0np0(286) generic id 13651
+### r5_none_na_1518 Sat Nov  7 05:30:50 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1638        5001           1        1626        6245
+
+### r5_A_0_64 Sat Nov  7 05:32:50 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1674        4965           1        1626        6209
+enp5s0np0(286) generic id 13658
+### r5_B_50_1518 Sat Nov  7 05:34:57 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1758        4881           1        1627        6125
+enp5s0np0(286) driver id 13665
+### posle_patched Sat Nov  7 05:37:45 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1630        5007           1        1629        6253
+
+### r5_C_90_1518 Sat Nov  7 05:37:46 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1660        4976           1        1629        6222
+enp5s0np0(297) offload id 13699
+### r5_C_90_64 Sat Nov  7 05:39:46 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1688        4948           1        1629        6194
+enp5s0np0(297) offload id 13706
+### r5_C_25_1518 Sat Nov  7 05:41:52 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1660        4976           1        1629        6223
+enp5s0np0(297) offload id 13713
+### r5_C_100_1518 Sat Nov  7 05:43:52 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1677        4959           1        1630        6206
+enp5s0np0(297) offload id 13720
+### r5_C_100_64 Sat Nov  7 05:45:23 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1657        4979           1        1630        6226
+enp5s0np0(297) offload id 13727
+### r5_C_0_1518 Sat Nov  7 05:46:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1683        4952           1        1630        6200
+enp5s0np0(297) offload id 13734
+### r5_C_50_64 Sat Nov  7 05:48:56 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1647        4988           1        1631        6236
+enp5s0np0(297) offload id 13741
+### r5_C_50_1518 Sat Nov  7 05:51:01 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1651        4983           1        1631        6232
+enp5s0np0(297) offload id 13748
+### r5_C_0_64 Sat Nov  7 05:53:02 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1667        4968           1        1631        6216
+enp5s0np0(297) offload id 13755
+### r5_C_25_64 Sat Nov  7 05:55:08 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp DF25530EE3653E76DB075B3
+RX:			4096
+0000
+Mem:            7883        1678        4956           1        1632        6205
+enp5s0np0(297) offload id 13762
+### original Sat Nov  7 05:58:17 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1630        5002           1        1634        6253
+
+### r5_B_100_64 Sat Nov  7 05:58:18 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1756        4876           1        1634        6127
+enp5s0np0(305) driver id 13796
+### r5_B_90_64 Sat Nov  7 05:59:50 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1798        4834           1        1634        6085
+enp5s0np0(305) driver id 13803
+### r5_none_na_64 Sat Nov  7 06:01:57 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1677        4955           1        1634        6206
+
+### r5_A_50_64 Sat Nov  7 06:04:05 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1642        4989           1        1635        6241
+enp5s0np0(305) generic id 13810
+### r5_A_25_64 Sat Nov  7 06:06:13 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1662        4968           1        1635        6221
+enp5s0np0(305) generic id 13817
+### r5_A_100_64 Sat Nov  7 06:08:21 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1660        4970           1        1635        6223
+enp5s0np0(305) generic id 13824
+### r5_A_90_64 Sat Nov  7 06:09:52 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1641        4989           1        1636        6242
+enp5s0np0(305) generic id 13831
+### r5_B_0_64 Sat Nov  7 06:11:59 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1760        4870           1        1636        6123
+enp5s0np0(305) driver id 13838
+### r5_B_50_64 Sat Nov  7 06:14:04 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1777        4852           1        1636        6106
+enp5s0np0(305) driver id 13845
+### r5_B_0_1518 Sat Nov  7 06:16:11 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1770        4859           1        1637        6113
+enp5s0np0(305) driver id 13852
+### r5_B_25_64 Sat Nov  7 06:18:12 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+nfp 06DC3CE26F4C3B51CE3F8DD
+RX:			4096
+0000
+Mem:            7883        1773        4855           1        1637        6110
+enp5s0np0(305) driver id 13859

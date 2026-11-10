@@ -1,0 +1,5 @@
+### 3t_64b_500k start 1794065334.012398815
+### 3t_64b_500k end 1794065435.066193213
+tenant 1 pass_pkts 5002326 pass_bytes 300139560 drop_pkts 4997307 drop_bytes 299838420
+tenant 2 pass_pkts 4997922 pass_bytes 299875320 drop_pkts 5001711 drop_bytes 300102660
+tenant 3 pass_pkts 5001769 pass_bytes 300106140 drop_pkts 4997864 drop_bytes 299871840

@@ -1,0 +1,120 @@
+### r1_bez_programa Fri Nov  6 05:49:15 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1787        5113           1        1359        6096
+
+     rx_tls_decrypted_packets: 0
+### r1_bez_programa_kraj Fri Nov  6 05:59:00 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1770        5128           1        1361        6113
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1772        5125           1        1362        6111
+### r1_native Fri Nov  6 06:00:16 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1868        5030           1        1362        6015
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdp qdisc mq master ovs-system 
+enp5s0np0(199) driver id 12448
+     rx_tls_decrypted_packets: 0
+### r1_native_kraj Fri Nov  6 06:10:00 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1777        5118           1        1364        6106
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1769        5125           1        1364        6113
+### r1_offload Fri Nov  6 06:11:18 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1770        5124           1        1365        6113
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-
+enp5s0np0(199) offload id 12455
+     rx_tls_decrypted_packets: 0
+### r1_offload_kraj Fri Nov  6 06:21:01 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1769        5123           1        1367        6114
+
+     rx_tls_decrypted_packets: 0
+### r2_bez_programa Fri Nov  6 06:22:18 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1772        5120           1        1367        6111
+
+     rx_tls_decrypted_packets: 0
+### r2_bez_programa_kraj Fri Nov  6 06:32:01 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1771        5119           1        1370        6112
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1767        5123           1        1370        6116
+### r2_native Fri Nov  6 06:33:20 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1865        5025           1        1370        6018
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdp qdisc mq master ovs-system 
+enp5s0np0(199) driver id 12462
+     rx_tls_decrypted_packets: 0
+### r2_native_kraj Fri Nov  6 06:43:03 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1812        5075           1        1372        6071
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1765        5121           1        1373        6118
+### r2_offload Fri Nov  6 06:44:21 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1767        5120           1        1373        6116
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-
+enp5s0np0(199) offload id 12469
+     rx_tls_decrypted_packets: 0
+### r2_offload_kraj Fri Nov  6 06:54:03 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1775        5110           1        1375        6108
+
+     rx_tls_decrypted_packets: 0
+### r3_bez_programa Fri Nov  6 06:55:22 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1768        5116           1        1375        6115
+
+     rx_tls_decrypted_packets: 0
+### r3_bez_programa_kraj Fri Nov  6 07:05:06 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1775        5107           1        1378        6108
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1769        5112           1        1378        6114
+### r3_native Fri Nov  6 07:06:23 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1866        5016           1        1378        6017
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdp qdisc mq master ovs-system 
+enp5s0np0(199) driver id 12476
+     rx_tls_decrypted_packets: 0
+### r3_native_kraj Fri Nov  6 07:16:06 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1813        5066           1        1380        6070
+
+     rx_tls_decrypted_packets: 0
+Mem:            7883        1766        5112           1        1381        6117
+### r3_offload Fri Nov  6 07:17:24 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1787        5091           1        1381        6096
+199: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-
+enp5s0np0(199) offload id 12483
+     rx_tls_decrypted_packets: 0
+### r3_offload_kraj Fri Nov  6 07:27:09 PM UTC 2026
+RX:			4096
+0000
+Mem:            7883        1780        5094           1        1385        6103
+
+     rx_tls_decrypted_packets: 0

@@ -1,0 +1,14 @@
+diff --git a/drivers/net/ethernet/netronome/nfp/nfd3/dp.c b/drivers/net/ethernet/netronome/nfp/nfd3/dp.c
+index d215efc6c..605537e81 100644
+--- a/drivers/net/ethernet/netronome/nfp/nfd3/dp.c
++++ b/drivers/net/ethernet/netronome/nfp/nfd3/dp.c
+@@ -1100,7 +1100,8 @@ static int nfp_nfd3_rx(struct nfp_net_rx_ring *rx_ring, int budget)
+ 		nfp_nfd3_rx_csum(dp, r_vec, rxd, &meta, skb);
+ 
+ #ifdef CONFIG_TLS_DEVICE
+-		if (rxd->rxd.flags & PCIE_DESC_RX_DECRYPTED) {
++		if ((rxd->rxd.flags & PCIE_DESC_RX_DECRYPTED) &&
++		    (netdev->features & NETIF_F_HW_TLS_RX)) {
+ 			skb->decrypted = true;
+ 			u64_stats_update_begin(&r_vec->rx_sync);
+ 			r_vec->hw_tls_rx++;

@@ -1,0 +1,44 @@
+### profil_novi_4096_rps0_pocetak Fri Nov  6 05:09:11 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+RX:			4096
+TX:			4096
+Adaptive RX: off  TX: off
+rx-usecs:	50
+rx-frames:	64
+0000
+qlen 1000
+Mem:            7883        1803        5317           1        1136        6080
+xdp=0
+### profil_novi_4096_rps0_kraj Fri Nov  6 05:20:11 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+RX:			4096
+TX:			4096
+Adaptive RX: off  TX: off
+rx-usecs:	50
+rx-frames:	64
+0000
+qlen 1000
+Mem:            7883        1800        5317           1        1139        6083
+xdp=0
+### profil_stari_262144_rpsffff_pocetak Fri Nov  6 05:20:57 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+RX:			262144
+TX:			262144
+Adaptive RX: on  TX: on
+rx-usecs:	50
+rx-frames:	64
+ffff
+qlen 10000
+Mem:            7883        4019        3097           1        1139        3864
+xdp=0
+### profil_stari_262144_rpsffff_kraj Fri Nov  6 05:31:55 PM UTC 2026
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+RX:			262144
+TX:			262144
+Adaptive RX: on  TX: on
+rx-usecs:	50
+rx-frames:	64
+ffff
+qlen 10000
+Mem:            7883        4014        3100           1        1142        3869
+xdp=0

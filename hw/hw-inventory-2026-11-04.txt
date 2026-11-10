@@ -1,0 +1,1345 @@
+Inventory collected: 2026-11-04T07:01:59+00:00 on SmartNIC-srv
+
+================ OS / KERNEL ================
+
+$ uname -a
+Linux SmartNIC-srv 6.8.0-142-generic #142-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:24:27 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+[rc=0]
+
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+[rc=0]
+
+$ uptime
+ 07:01:59 up 26 days, 15:32,  2 users,  load average: 0.21, 0.12, 0.04
+[rc=0]
+
+================ CPU ================
+
+$ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           43 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 7 2700X Eight-Core Processor
+CPU family:                              23
+Model:                                   8
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Stepping:                                2
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      101%
+CPU max MHz:                             3700.0000
+CPU min MHz:                             2200.0000
+BogoMIPS:                                7385.44
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb hw_pstate ssbd ibpb vmmcall fsgsbase bmi1 avx2 smep bmi2 rdseed adx smap clflushopt sha_ni xsaveopt xsavec xgetbv1 clzero xsaveerptr arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif overflow_recov succor smca sev sev_es ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               256 KiB (8 instances)
+L1i cache:                               512 KiB (8 instances)
+L2 cache:                                4 MiB (8 instances)
+L3 cache:                                16 MiB (2 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-15
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; untrained return thunk; SMT vulnerable
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+[rc=0]
+
+$ governors (unique count)
+     16 schedutil
+
+$ cpufreq driver
+acpi-cpufreq
+
+$ intel_pstate/boost
+cat: /sys/devices/system/cpu/intel_pstate/no_turbo: No such file or directory
+1
+
+$ cat /proc/cmdline
+BOOT_IMAGE=/boot/vmlinuz-6.8.0-142-generic root=UUID=<uklonjeno> ro
+[rc=0]
+
+$ isolated/nohz_full
+
+          (null)
+
+$ hugepages
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+FileHugePages:         0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+/sys/devices/system/node/node0/hugepages/hugepages-1048576kB/nr_hugepages: 0
+/sys/devices/system/node/node0/hugepages/hugepages-2048kB/nr_hugepages: 0
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       4.3Gi       1.0Gi       1.9Mi       2.9Gi       3.4Gi
+Swap:          4.0Gi       3.2Mi       4.0Gi
+[rc=0]
+
+$ numactl --hardware
+available: 1 nodes (0)
+node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+node 0 size: 7883 MB
+node 0 free: 1053 MB
+node distances:
+node   0 
+  0:  10 
+[rc=0]
+
+================ PCI NICs ================
+
+$ lspci -nn | grep -iE 'ethernet|network'
+03:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 16)
+05:00.0 Ethernet controller [0200]: Netronome Systems, Inc. Device [19ee:4000]
+
+================ NETDEVS ================
+
+$ ip -br link
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eno1             UP             18:c0:4d:3a:8e:04 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+enp5s0np0        UP             00:15:4d:13:88:70 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+enp5s0np1        DOWN           00:15:4d:13:88:71 <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+docker0          DOWN           c6:1a:c0:f7:86:a7 <NO-CARRIER,BROADCAST,MULTICAST,UP> 
+ovs-system       DOWN           4e:54:33:80:98:83 <BROADCAST,MULTICAST> 
+br-tier0         UNKNOWN        00:15:4d:13:88:70 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+t0-ovs-1@if4     UP             5e:2d:2e:81:c1:67 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+t0-ovs-2@if4     UP             be:79:c6:b1:02:6c <BROADCAST,MULTICAST,UP,LOWER_UP> 
+t0-ovs-3@if4     UP             56:c0:04:f6:ff:ef <BROADCAST,MULTICAST,UP,LOWER_UP> 
+[rc=0]
+
+$ ip -d link show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00 promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 
+2: eno1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 10000
+    link/ether 18:c0:4d:3a:8e:04 brd ff:ff:ff:ff:ff:ff promiscuity 0  allmulti 0 minmtu 68 maxmtu 9194 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 64000 gso_max_segs 64 tso_max_size 64000 tso_max_segs 64 gro_max_size 65536 parentbus pci parentdev 0000:03:00.0 
+    altname enp3s0
+3: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq master ovs-system state UP mode DEFAULT group default qlen 10000
+    link/ether 00:15:4d:13:88:70 brd ff:ff:ff:ff:ff:ff promiscuity 1  allmulti 0 minmtu 68 maxmtu 9216 
+    openvswitch_slave addrgenmode eui64 numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 64 tso_max_size 65536 tso_max_segs 64 gro_max_size 65536 portname p0 switchid 00154d13886f parentbus pci parentdev 0000:05:00.0 
+4: enp5s0np1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 10000
+    link/ether 00:15:4d:13:88:71 brd ff:ff:ff:ff:ff:ff promiscuity 0  allmulti 0 minmtu 68 maxmtu 9216 addrgenmode eui64 numtxqueues 31 numrxqueues 31 gso_max_size 65536 gso_max_segs 64 tso_max_size 65536 tso_max_segs 64 gro_max_size 65536 portname p1 switchid 00154d13886f parentbus pci parentdev 0000:05:00.0 
+44: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default 
+    link/ether c6:1a:c0:f7:86:a7 brd ff:ff:ff:ff:ff:ff promiscuity 0  allmulti 0 minmtu 68 maxmtu 65535 
+    bridge forward_delay 1500 hello_time 200 max_age 2000 ageing_time 30000 stp_state 0 priority 32768 vlan_filtering 0 vlan_protocol 802.1Q bridge_id 8000.c6:1a:c0:f7:86:a7 designated_root 8000.c6:1a:c0:f7:86:a7 root_port 0 root_path_cost 0 topology_change 0 topology_change_detected 0 hello_timer    0.00 tcn_timer    0.00 topology_change_timer    0.00 gc_timer  152.95 vlan_default_pvid 1 vlan_stats_enabled 0 vlan_stats_per_port 0 group_fwd_mask 0 group_address 01:80:c2:00:00:00 mcast_snooping 1 no_linklocal_learn 0 mcast_vlan_snooping 0 mcast_router 1 mcast_query_use_ifaddr 0 mcast_querier 0 mcast_hash_elasticity 16 mcast_hash_max 4096 mcast_last_member_count 2 mcast_startup_query_count 2 mcast_last_member_interval 100 mcast_membership_interval 26000 mcast_querier_interval 25500 mcast_query_interval 12500 mcast_query_response_interval 1000 mcast_startup_query_interval 3125 mcast_stats_enabled 0 mcast_igmp_version 2 mcast_mld_version 1 nf_call_iptables 0 nf_call_ip6tables 0 nf_call_arptables 0 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 
+63: ovs-system: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 1000
+    link/ether 4e:54:33:80:98:83 brd ff:ff:ff:ff:ff:ff promiscuity 1  allmulti 0 minmtu 68 maxmtu 65535 
+    openvswitch addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 
+64: br-tier0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/ether 00:15:4d:13:88:70 brd ff:ff:ff:ff:ff:ff promiscuity 1  allmulti 0 minmtu 68 maxmtu 65535 
+    openvswitch addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 
+137: t0-ovs-1@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+    link/ether 5e:2d:2e:81:c1:67 brd ff:ff:ff:ff:ff:ff link-netnsid 3 promiscuity 1  allmulti 0 minmtu 68 maxmtu 65535 
+    veth 
+    openvswitch_slave addrgenmode eui64 numtxqueues 16 numrxqueues 16 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 
+138: t0-ovs-2@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+    link/ether be:79:c6:b1:02:6c brd ff:ff:ff:ff:ff:ff link-netnsid 4 promiscuity 1  allmulti 0 minmtu 68 maxmtu 65535 
+    veth 
+    openvswitch_slave addrgenmode eui64 numtxqueues 16 numrxqueues 16 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 
+139: t0-ovs-3@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+    link/ether 56:c0:04:f6:ff:ef brd ff:ff:ff:ff:ff:ff link-netnsid 5 promiscuity 1  allmulti 0 minmtu 68 maxmtu 65535 
+    veth 
+    openvswitch_slave addrgenmode eui64 numtxqueues 16 numrxqueues 16 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 
+[rc=0]
+
+---- eno1 ----
+driver: r8169
+version: 6.8.0-142-generic
+firmware-version: rtl8168h-2_0.0.2 02/26/15
+expansion-rom-version: 
+bus-info: 0000:03:00.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+$ ethtool -k eno1 | grep hw-tc-offload
+hw-tc-offload: off [fixed]
+$ ethtool eno1 (speed/link)
+	Speed: 100Mb/s
+	Duplex: Full
+	Link detected: yes
+$ numa_node: -1  sriov_totalvfs:   sriov_numvfs: 
+
+---- enp5s0np0 ----
+driver: nfp
+version: 6.8.0-142-generic
+firmware-version: 0.0.3.5 0.22 nic-2.1.16.1 nic
+expansion-rom-version: 
+bus-info: 0000:05:00.0
+supports-statistics: yes
+supports-test: yes
+supports-eeprom-access: yes
+supports-register-dump: yes
+supports-priv-flags: no
+$ ethtool -k enp5s0np0 | grep hw-tc-offload
+hw-tc-offload: off [fixed]
+$ ethtool enp5s0np0 (speed/link)
+	Speed: 10000Mb/s
+	Duplex: Full
+	Link detected: yes
+$ numa_node: -1  sriov_totalvfs: 0  sriov_numvfs: 0
+
+---- enp5s0np1 ----
+driver: nfp
+version: 6.8.0-142-generic
+firmware-version: 0.0.3.5 0.22 nic-2.1.16.1 nic
+expansion-rom-version: 
+bus-info: 0000:05:00.0
+supports-statistics: yes
+supports-test: yes
+supports-eeprom-access: yes
+supports-register-dump: yes
+supports-priv-flags: no
+$ ethtool -k enp5s0np1 | grep hw-tc-offload
+hw-tc-offload: off [fixed]
+$ ethtool enp5s0np1 (speed/link)
+	Speed: Unknown!
+	Duplex: Unknown! (255)
+	Link detected: no
+$ numa_node: -1  sriov_totalvfs: 0  sriov_numvfs: 0
+
+================ DEVLINK ================
+
+$ devlink dev
+pci/0000:05:00.0
+[rc=0]
+
+$ devlink dev info
+pci/0000:05:00.0:
+  driver nfp
+  serial_number <uklonjeno>
+  versions:
+      fixed:
+        board.id AMDA0099-0001
+        board.rev 11
+        board.manufacture SMC
+        board.model carbon
+[rc=0]
+
+$ devlink dev eswitch show
+Devlink identification ("bus_name/dev_name") expected
+[rc=1]
+
+$ devlink port show
+pci/0000:05:00.0/0: type eth netdev enp5s0np0 flavour physical port 0 splittable false lanes 1
+pci/0000:05:00.0/4: type eth netdev enp5s0np1 flavour physical port 1 splittable false lanes 1
+[rc=0]
+
+$ devlink dev eswitch show pci/0000:05:00.0
+kernel answers: Operation not permitted
+[rc=1]
+
+$ devlink dev param show pci/0000:05:00.0
+Parameter name expected.
+[rc=1]
+
+$ devlink health show pci/0000:05:00.0
+Reporter's name is expected.
+[rc=1]
+
+================ VENDOR TOOLS (query only) ================
+mstflint: MISSING
+mlxconfig: MISSING
+mlxlink: MISSING
+mget_temp: MISSING
+mlxfwmanager: MISSING
+mst: MISSING
+mlxburn: MISSING
+flint: MISSING
+ofed_info: MISSING
+bfver: MISSING
+
+$ lspci BlueField check
+
+$ rshim present?
+ls: cannot access '/dev/rshim*': No such file or directory
+inactive
+
+$ tmfifo_net?
+Device "tmfifo_net0" does not exist.
+
+================ OVS ================
+
+$ ovs-vsctl --version
+ovs-vsctl (Open vSwitch) 3.3.9
+DB Schema 8.5.1
+[rc=0]
+
+$ ovs-vsctl show
+ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (Permission denied)
+[rc=1]
+
+$ sudo -n ovs-vsctl show
+e092a899-d4a6-4dda-8769-1c9979955d47
+    Bridge br-tier0
+        fail_mode: secure
+        Port t0-ovs-2
+            Interface t0-ovs-2
+        Port t0-ovs-3
+            Interface t0-ovs-3
+        Port t0-ovs-1
+            Interface t0-ovs-1
+        Port enp5s0np0
+            Interface enp5s0np0
+        Port br-tier0
+            Interface br-tier0
+                type: internal
+    ovs_version: "3.3.9"
+[rc=0]
+
+$ ovs-vsctl get Open_vSwitch . other_config
+ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (Permission denied)
+[rc=1]
+
+$ sudo -n ovs-vsctl get Open_vSwitch . other_config
+{}
+[rc=0]
+
+$ sudo -n ovs-vsctl get Open_vSwitch . dpdk_version
+none
+[rc=0]
+
+$ sudo -n ovs-vsctl get Open_vSwitch . iface_types
+[afxdp, afxdp-nonpmd, bareudp, erspan, geneve, gre, gtpu, internal, ip6erspan, ip6gre, lisp, patch, srv6, stt, system, tap, vxlan]
+[rc=0]
+
+$ sudo -n ovs-appctl dpif/show
+system@ovs-system: hit:7792734191 missed:39668785
+  br-tier0:
+    br-tier0 65534/1: (internal)
+    enp5s0np0 1/2: (system)
+    t0-ovs-1 60/6: (system)
+    t0-ovs-2 61/3: (system)
+    t0-ovs-3 62/4: (system)
+[rc=0]
+
+$ sudo -n ovs-appctl dpif/offload/show
+"dpif/offload/show" is not a valid command (use "list-commands" to see a list of valid commands)
+ovs-appctl: ovs-vswitchd: server returned an error
+[rc=2]
+
+$ sudo -n ovs-appctl dpctl/dump-flows type=offloaded
+[rc=0]
+
+$ offloaded flow count
+0
+
+$ ovs-vswitchd instances
+452336 ovs-vswitchd unix:/var/run/openvswitch/db.sock -vconsole:emer -vsyslog:err -vfile:info --mlockall --no-chdir --log-file=/var/log/openvswitch/ovs-vswitchd.log --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach
+1003255 ovs-vswitchd unix:/var/run/openvswitch/db.sock --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach --log-file=/var/log/openvswitch/ovs-vswitchd.log -vconsole:off
+1003431 ovs-vswitchd unix:/var/run/openvswitch/db.sock --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach --log-file=/var/log/openvswitch/ovs-vswitchd.log -vconsole:off
+1003626 ovs-vswitchd unix:/var/run/openvswitch/db.sock --pidfile=/var/run/openvswitch/ovs-vswitchd.pid --detach --log-file=/var/log/openvswitch/ovs-vswitchd.log -vconsole:off
+
+$ systemctl is-active openvswitch-switch
+active
+[rc=0]
+
+================ TC / EBPF / XDP / DPDK ================
+
+$ tc -V
+tc utility, iproute2-6.1.0, libbpf 1.3.0
+[rc=0]
+bpftool: /usr/sbin/bpftool
+xdp-loader: /usr/sbin/xdp-loader
+clang: /usr/bin/clang
+llc: MISSING
+bpftrace: /usr/bin/bpftrace
+pkg-config: MISSING
+dpdk-testpmd: MISSING
+dpdk-devbind.py: MISSING
+dpdk-proc-info: MISSING
+
+$ clang --version
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Target: x86_64-pc-linux-gnu
+Thread model: posix
+InstalledDir: /usr/bin
+[rc=0]
+
+$ bpftool version
+bpftool v7.4.0
+using libbpf v1.4
+features:
+[rc=0]
+
+$ dpkg dpdk/xdp packages
+libbpf-dev:amd64 1:1.3.0-2build2
+libbpf1:amd64 1:1.3.0-2build2
+libbpfcc:amd64 0.29.1+ds-1ubuntu7
+libsensors-config 1:3.6.0-9build1
+linux-tools-6.8.0-142 6.8.0-142.142
+linux-tools-6.8.0-142-generic 6.8.0-142.142
+linux-tools-6.8.0-147 6.8.0-147.147
+linux-tools-6.8.0-147-generic 6.8.0-147.147
+linux-tools-common 6.8.0-147.147
+lm-sensors 1:3.6.0-9build1
+openvswitch-common 3.3.9-0ubuntu0.24.04.1
+openvswitch-switch 3.3.9-0ubuntu0.24.04.1
+python3-openvswitch 3.3.9-0ubuntu0.24.04.1
+sysstat 12.6.1-2
+xdp-tools 1.4.2-1ubuntu4
+
+$ BPF kernel config
+CONFIG_BPF_SYSCALL=y
+CONFIG_XDP_SOCKETS=y
+CONFIG_NET_CLS_FLOWER=m
+CONFIG_NET_ACT_CT=m
+CONFIG_MLX5_ESWITCH=y
+CONFIG_MLX5_CLS_ACT=y
+CONFIG_MLX5_TC_CT=y
+
+================ TEMPERATURE ================
+
+$ sensors
+nouveau-pci-0600
+Adapter: PCI adapter
+fan1:         725 RPM
+temp1:        +35.0°C  (high = +95.0°C, hyst =  +3.0°C)
+                       (crit = +105.0°C, hyst =  +5.0°C)
+                       (emerg = +135.0°C, hyst =  +5.0°C)
+
+k10temp-pci-00c3
+Adapter: PCI adapter
+Tctl:         +48.8°C  
+Tdie:         +38.8°C  
+
+acpitz-acpi-0
+Adapter: ACPI interface
+temp1:        +16.8°C  
+
+gigabyte_wmi-virtual-0
+Adapter: Virtual device
+temp1:        +30.0°C  
+temp2:        +36.0°C  
+temp3:        +24.0°C  
+temp4:        +31.0°C  
+temp5:        +29.0°C  
+temp6:        +34.0°C  
+
+nfp-pci-0500
+Adapter: PCI adapter
+temp1:        +55.5°C  (high = +95.0°C, crit = +105.0°C)
+power1:       11.81 W  (max =  25.00 W)
+power2:       10.37 W  
+power3:        1.45 W  
+
+[rc=0]
+
+$ hwmon
+/sys/class/hwmon/hwmon0 name=acpitz device=/sys/devices/virtual/thermal/thermal_zone0
+  temp1_input label= value=16800
+/sys/class/hwmon/hwmon1 name=nfp device=/sys/devices/pci0000:00/0000:00:01.3/0000:01:00.2/0000:02:04.0/0000:05:00.0
+  temp1_input label= value=56000
+/sys/class/hwmon/hwmon2 name=k10temp device=/sys/devices/pci0000:00/0000:00:18.3
+  temp1_input label=Tctl value=48000
+  temp2_input label=Tdie value=38000
+/sys/class/hwmon/hwmon3 name=gigabyte_wmi device=/sys/devices/platform/PNP0C14:01/wmi_bus/wmi_bus-PNP0C14:01/DEADBEEF-2001-0000-00A0-C90629100000
+  temp1_input label= value=30000
+  temp2_input label= value=36000
+  temp3_input label= value=33000
+  temp4_input label= value=31000
+  temp5_input label= value=29000
+  temp6_input label= value=34000
+/sys/class/hwmon/hwmon4 name=nouveau device=/sys/devices/pci0000:00/0000:00:03.1/0000:06:00.0
+  temp1_input label= value=34000
+
+$ thermal zones
+/sys/class/thermal/thermal_zone0 type=acpitz temp=16800
+
+$ NIC PCI hwmon
+0000:03:00.0: 
+0000:05:00.0: /sys/bus/pci/devices/0000:05:00.0/hwmon/hwmon1 
+
+================ ENERGY ================
+
+$ powercap tree
+total 0
+drwxr-xr-x  2 root root 0 Nov  4 07:02 .
+drwxr-xr-x 80 root root 0 Oct  8 15:29 ..
+lrwxrwxrwx  1 root root 0 Oct  8 15:29 intel-rapl -> ../../devices/virtual/powercap/intel-rapl
+lrwxrwxrwx  1 root root 0 Nov  4 07:02 intel-rapl:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0
+lrwxrwxrwx  1 root root 0 Nov  4 07:02 intel-rapl:0:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:0
+/sys/class/powercap/intel-rapl:0 name=package-0 perms=-r-------- root
+  plain read: cat: '/sys/class/powercap/intel-rapl:0/energy_uj': Permission denied
+  sudo -n read: 1846979892
+  max_energy_range_uj: 65532610987
+/sys/class/powercap/intel-rapl:0:0 name=core perms=-r-------- root
+  plain read: cat: '/sys/class/powercap/intel-rapl:0:0/energy_uj': Permission denied
+  sudo -n read: 11191595745
+  max_energy_range_uj: 65532610987
+
+$ perf --version
+perf version 6.8.12
+[rc=0]
+
+$ perf list | grep -i power
+  power/energy-pkg/                                  [Kernel PMU event]
+
+$ perf_event_paranoid: 4
+
+$ /sys/bus/event_source/devices/power
+energy-pkg
+energy-pkg.scale
+energy-pkg.unit
+ipmitool: MISSING
+ls: cannot access '/dev/ipmi*': No such file or directory
+
+$ dmi
+sys_vendor: Gigabyte Technology Co., Ltd.
+product_name: B450 GAMING X
+board_name: B450 GAMING X
+bios_version: F50
+
+================ CPU ACCOUNTING ================
+
+$ stat -fc %T /sys/fs/cgroup
+cgroup2fs
+[rc=0]
+
+$ cat /sys/fs/cgroup/cgroup.controllers
+cpuset cpu io memory hugetlb pids rdma misc
+[rc=0]
+mpstat: /usr/bin/mpstat
+pidstat: /usr/bin/pidstat
+sar: /usr/bin/sar
+perf: /usr/bin/perf
+turbostat: /usr/bin/turbostat
+
+================ TENANTS ================
+
+$ ip netns list
+ovs-3
+ovs-2
+ovs-1
+[rc=0]
+
+$ sudo -n ip netns list
+ovs-3 (id: 5)
+ovs-2 (id: 4)
+ovs-1 (id: 3)
+[rc=0]
+
+$ docker ps -a
+CONTAINER ID   IMAGE                      COMMAND       CREATED       STATUS       PORTS     NAMES
+fef595c34eee   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-3
+3d61e9e1cb52   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-2
+1e59a605fcbc   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-1
+28feb929cb02   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 weeks             ovs-tier0
+5f18b9081e5a   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc3
+9aa2cbfc10d7   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc2
+5a4ce107bc8f   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc1
+[rc=0]
+
+$ sudo -n docker ps -a
+CONTAINER ID   IMAGE                      COMMAND       CREATED       STATUS       PORTS     NAMES
+fef595c34eee   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-3
+3d61e9e1cb52   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-2
+1e59a605fcbc   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 days              ovs-1
+28feb929cb02   server-lab/ovs:latest      "/agent.sh"   3 weeks ago   Up 3 weeks             ovs-tier0
+5f18b9081e5a   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc3
+9aa2cbfc10d7   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc2
+5a4ce107bc8f   nicolaka/netshoot:latest   "iperf3 -s"   3 weeks ago   Up 3 weeks             svc1
+[rc=0]
+podman: MISSING
+virsh: MISSING
+
+Inventory finished: 2026-11-04T07:02:01+00:00
+
+######## ADDENDUM 2026-11-04T07:02:52+00:00 ########
+
+================ NFP DEVLINK (sudo -n) ================
+
+$ sudo -n devlink dev eswitch show pci/0000:05:00.0
+kernel answers: Operation not supported
+[rc=1]
+
+$ sudo -n devlink dev param show
+[rc=0]
+
+$ sudo -n devlink dev info pci/0000:05:00.0
+pci/0000:05:00.0:
+  driver nfp
+  serial_number <uklonjeno>
+  versions:
+      fixed:
+        board.id AMDA0099-0001
+        board.rev 11
+        board.manufacture SMC
+        board.model carbon
+[rc=0]
+
+$ sudo -n devlink port show
+pci/0000:05:00.0/0: type eth netdev enp5s0np0 flavour physical port 0 splittable false lanes 1
+pci/0000:05:00.0/4: type eth netdev enp5s0np1 flavour physical port 1 splittable false lanes 1
+[rc=0]
+
+================ NFP PCI ================
+
+$ sudo -n lspci -vv -s 05:00.0
+05:00.0 Ethernet controller: Netronome Systems, Inc. Device 4000
+	Subsystem: Netronome Systems, Inc. Device 4001
+	Control: I/O- Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx+
+	Status: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-
+	Latency: 0, Cache Line Size: 64 bytes
+	Interrupt: pin A routed to IRQ 29
+	IOMMU group: 0
+	Region 0: Memory at d8000000 (64-bit, prefetchable) [size=128M]
+	Region 2: Memory at e0000000 (64-bit, prefetchable) [size=64M]
+	Region 4: Memory at e4000000 (64-bit, prefetchable) [size=16M]
+	Expansion ROM at f0000000 [disabled] [size=16M]
+	Capabilities: [80] Power Management version 3
+		Flags: PMEClk- DSI- D1+ D2- AuxCurrent=0mA PME(D0+,D1+,D2-,D3hot+,D3cold-)
+		Status: D0 NoSoftRst+ PME-Enable- DSel=0 DScale=0 PME-
+	Capabilities: [b0] MSI-X: Enable+ Count=256 Masked-
+		Vector table: BAR=0 offset=00000000
+		PBA: BAR=0 offset=01100190
+	Capabilities: [c0] Express (v2) Endpoint, MSI 00
+		DevCap:	MaxPayload 512 bytes, PhantFunc 0, Latency L0s <1us, L1 <1us
+			ExtTag- AttnBtn- AttnInd- PwrInd- RBE+ FLReset+ SlotPowerLimit 0W
+		DevCtl:	CorrErr+ NonFatalErr+ FatalErr+ UnsupReq+
+			RlxdOrd+ ExtTag- PhantFunc- AuxPwr- NoSnoop+ FLReset-
+			MaxPayload 128 bytes, MaxReadReq 512 bytes
+		DevSta:	CorrErr+ NonFatalErr- FatalErr- UnsupReq+ AuxPwr- TransPend-
+		LnkCap:	Port #0, Speed 8GT/s, Width x4, ASPM L0s L1, Exit Latency L0s <1us, L1 <1us
+			ClockPM- Surprise- LLActRep- BwNot- ASPMOptComp+
+		LnkCtl:	ASPM Disabled; RCB 64 bytes, Disabled- CommClk+
+			ExtSynch- ClockPM- AutWidDis- BWInt- AutBWInt-
+		LnkSta:	Speed 5GT/s (downgraded), Width x4
+			TrErr- Train- SlotClk+ DLActive- BWMgmt- ABWMgmt-
+		DevCap2: Completion Timeout: Range B, TimeoutDis+ NROPrPrP- LTR-
+			 10BitTagComp- 10BitTagReq- OBFF Via message, ExtFmt- EETLPPrefix-
+			 EmergencyPowerReduction Not Supported, EmergencyPowerReductionInit-
+			 FRS- TPHComp+ ExtTPHComp-
+			 AtomicOpsCap: 32bit+ 64bit+ 128bitCAS+
+		DevCtl2: Completion Timeout: 50us to 50ms, TimeoutDis- LTR- 10BitTagReq- OBFF Disabled,
+			 AtomicOpsCtl: ReqEn-
+		LnkCap2: Supported Link Speeds: 2.5-8GT/s, Crosslink- Retimer- 2Retimers- DRS-
+		LnkCtl2: Target Link Speed: 2.5GT/s, EnterCompliance- SpeedDis-
+			 Transmit Margin: Normal Operating Range, EnterModifiedCompliance- ComplianceSOS-
+			 Compliance Preset/De-emphasis: -6dB de-emphasis, 0dB preshoot
+		LnkSta2: Current De-emphasis Level: -6dB, EqualizationComplete- EqualizationPhase1-
+			 EqualizationPhase2- EqualizationPhase3- LinkEqualizationRequest-
+			 Retimer- 2Retimers- CrosslinkRes: unsupported
+	Capabilities: [100 v2] Advanced Error Reporting
+		UESta:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		UEMsk:	DLP- SDES- TLP- FCP- CmpltTO- CmpltAbrt- UnxCmplt- RxOF- MalfTLP- ECRC- UnsupReq- ACSViol-
+		UESvrt:	DLP+ SDES+ TLP- FCP+ CmpltTO- CmpltAbrt- UnxCmplt- RxOF+ MalfTLP+ ECRC- UnsupReq- ACSViol-
+		CESta:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr-
+		CEMsk:	RxErr- BadTLP- BadDLLP- Rollover- Timeout- AdvNonFatalErr+
+		AERCap:	First Error Pointer: 00, ECRCGenCap+ ECRCGenEn- ECRCChkCap+ ECRCChkEn-
+			MultHdrRecCap- MultHdrRecEn- TLPPfxPres- HdrLogCap-
+		HeaderLog: 00000000 00000000 00000000 00000000
+	Capabilities: [140 v1] Alternative Routing-ID Interpretation (ARI)
+		ARICap:	MFVC- ACS-, Next Function: 0
+		ARICtl:	MFVC- ACS-, Function Group: 0
+	Capabilities: [150 v1] Device Serial Number <uklonjeno>
+	Capabilities: [200 v1] Single Root I/O Virtualization (SR-IOV)
+		IOVCap:	Migration- 10BitTagReq- Interrupt Message Number: 000
+		IOVCtl:	Enable- Migration- Interrupt- MSE- ARIHierarchy- 10BitTagReq-
+		IOVSta:	Migration-
+		Initial VFs: 64, Total VFs: 64, Number of VFs: 0, Function Dependency Link: 00
+		VF offset: 64, stride: 1, Device ID: 6003
+		Supported Page Size: 00000553, System Page Size: 00000001
+		Region 0: Memory at 00000000f5000000 (64-bit, non-prefetchable)
+		Region 2: Memory at 00000000f1000000 (64-bit, non-prefetchable)
+		VF Migration: offset: 00000000, BIR: 0
+	Capabilities: [300 v1] Secondary PCI Express
+		LnkCtl3: LnkEquIntrruptEn- PerformEqu-
+		LaneErrStat: 0
+	Kernel driver in use: nfp
+	Kernel modules: nfp
+
+[rc=0]
+
+$ ls -l /sys/bus/pci/devices/0000:05:00.0/driver
+lrwxrwxrwx 1 root root 0 Oct  8 15:29 /sys/bus/pci/devices/0000:05:00.0/driver -> ../../../../../../bus/pci/drivers/nfp
+[rc=0]
+
+$ sriov
+sriov_totalvfs: 0
+sriov_numvfs: 0
+sriov_drivers_autoprobe: 1
+
+================ NFP DRIVER / FIRMWARE FILES ================
+
+$ modinfo nfp
+filename:       /lib/modules/6.8.0-142-generic/kernel/drivers/net/ethernet/netronome/nfp/nfp.ko.zst
+description:    The Network Flow Processor (NFP) driver.
+license:        GPL
+author:         Corigine, Inc. <oss-drivers@corigine.com>
+firmware:       netronome/nic_AMDA0099-0001_1x10_1x25.nffw
+firmware:       netronome/nic_AMDA0099-0001_2x25.nffw
+firmware:       netronome/nic_AMDA0099-0001_2x10.nffw
+firmware:       netronome/nic_AMDA0097-0001_8x10.nffw
+firmware:       netronome/nic_AMDA0097-0001_4x10_1x40.nffw
+firmware:       netronome/nic_AMDA0097-0001_2x40.nffw
+firmware:       netronome/nic_AMDA0096-0001_2x10.nffw
+firmware:       netronome/nic_AMDA0081-0001_4x10.nffw
+firmware:       netronome/nic_AMDA0081-0001_1x40.nffw
+firmware:       netronome/nic_AMDA0058-0012_2x40.nffw
+firmware:       netronome/nic_AMDA0058-0011_2x40.nffw
+srcversion:     06DC3CE26F4C3B51CE3F8DD
+alias:          pci:v00001DA8d00006003sv00001DA8sd*bc*sc*i*
+alias:          pci:v00001DA8d00003803sv00001DA8sd*bc*sc*i*
+alias:          pci:v000019EEd00006003sv000019EEsd*bc*sc*i*
+alias:          pci:v000019EEd00003803sv000019EEsd*bc*sc*i*
+alias:          pci:v00001DA8d00006000sv00001DA8sd*bc*sc*i*
+alias:          pci:v00001DA8d00005000sv00001DA8sd*bc*sc*i*
+alias:          pci:v00001DA8d00004000sv00001DA8sd*bc*sc*i*
+alias:          pci:v00001DA8d00003800sv00001DA8sd*bc*sc*i*
+alias:          pci:v000019EEd00006000sv000019EEsd*bc*sc*i*
+alias:          pci:v000019EEd00005000sv000019EEsd*bc*sc*i*
+alias:          pci:v000019EEd00004000sv000019EEsd*bc*sc*i*
+alias:          pci:v000019EEd00003800sv000019EEsd*bc*sc*i*
+depends:        tls
+retpoline:      Y
+intree:         Y
+name:           nfp
+vermagic:       6.8.0-142-generic SMP preempt mod_unload modversions 
+sig_id:         PKCS#7
+signer:         Build time autogenerated kernel key
+sig_key:        16:14:11:E6:2E:C0:DC:9F:67:18:E1:6F:14:6E:A2:D7:33:4D:7E:D1
+sig_hashalgo:   sha512
+signature:      78:F0:EB:E4:5E:86:36:FE:87:17:6D:A4:80:A7:89:05:16:7B:D2:17:
+		89:A0:64:8A:F0:F9:AD:DF:C8:D6:D9:AE:F6:CC:BC:50:53:4E:8C:EC:
+		B0:73:C4:5B:1A:73:17:80:87:5D:42:6A:7A:CE:BE:9A:87:D9:60:35:
+		E7:82:D8:F4:91:5F:91:08:8A:6B:BD:8C:84:CC:77:E9:8A:8B:CA:84:
+		77:91:2E:FD:06:1D:C1:A2:11:D0:2B:77:50:32:E4:8E:D0:87:A0:8E:
+		B8:99:06:28:94:86:95:03:6C:48:F3:B4:18:E0:A0:E1:E8:FA:86:82:
+		B1:0D:A9:A0:D8:D0:C8:13:AC:EE:51:FA:78:DF:E5:47:F6:B9:08:46:
+		1C:A0:A4:1E:5F:3D:EF:E4:E5:EE:52:D0:21:16:EC:6C:1E:AE:D4:3B:
+		A7:FC:23:52:8F:0E:1E:A7:5B:B8:D4:26:FB:C9:4B:F6:34:9C:22:15:
+		34:0A:CE:A5:55:CD:04:B0:70:84:47:72:AB:BC:8F:6F:B2:7C:45:5A:
+		11:4F:37:E6:E8:79:70:08:E3:8D:E4:9A:F5:2F:4D:39:0C:33:81:FB:
+		68:30:A6:A5:AF:5C:47:6D:5F:49:91:09:A5:2E:A3:32:AB:61:9B:AC:
+		AC:66:07:E9:10:C8:09:7D:ED:52:1C:25:1D:79:95:61:75:98:56:9F:
+		E8:02:BE:3D:5E:BD:9C:DD:DA:A7:F5:1E:F7:3B:FE:54:2F:16:95:4D:
+		95:28:F0:41:7B:D1:59:92:12:D2:33:99:52:78:22:92:49:CF:23:51:
+		DB:3D:CB:5B:7B:03:8E:BD:51:22:31:D6:7C:00:30:8E:5B:D6:06:27:
+		31:4B:A7:E0:69:F0:D9:8D:4A:1C:55:A9:EF:83:A6:E6:AF:ED:4D:B4:
+		79:CA:81:AE:01:50:58:8B:8C:DD:F5:66:3F:68:0E:2A:B0:51:F8:23:
+		2B:8F:DC:31:8B:2D:34:EE:C2:FC:63:6C:B6:B6:1B:84:44:E1:A0:C4:
+		B5:74:0F:A7:12:3E:B0:D8:62:1C:98:2E:79:3A:B9:39:21:76:03:F6:
+		55:24:1F:34:54:6D:18:96:36:4E:A0:5A:5C:F9:E4:56:2D:92:C8:A5:
+		56:67:1F:1C:2C:28:F6:45:AF:CA:AC:D1:7D:C2:D4:65:68:54:32:97:
+		E8:47:49:A9:C5:6B:E0:28:3F:60:97:D5:32:9C:DC:AA:0F:5D:21:A1:
+		B6:E3:1B:E5:BC:A7:A2:36:2F:8E:B8:A2:61:C5:8A:42:13:C5:6F:E8:
+		52:8C:2C:FC:64:94:9C:6C:DB:9C:A3:A4:B6:1F:3F:CD:66:D8:ED:CE:
+		95:59:BD:DB:9E:D1:92:AD:52:AD:1F:44
+[rc=0]
+
+$ nfp params
+/sys/module/nfp/parameters/*: cat: '/sys/module/nfp/parameters/*': No such file or directory
+
+$ kernel config NFP
+CONFIG_BPF_JIT=y
+CONFIG_NET_CLS_BPF=m
+CONFIG_NET_ACT_MIRRED=m
+CONFIG_NET_ACT_PEDIT=m
+CONFIG_NET_ACT_CSUM=m
+CONFIG_NET_ACT_VLAN=m
+CONFIG_NET_ACT_BPF=m
+CONFIG_NET_ACT_TUNNEL_KEY=m
+CONFIG_NFP=m
+CONFIG_NFP_APP_FLOWER=y
+CONFIG_NFP_APP_ABM_NIC=y
+CONFIG_NFP_NET_IPSEC=y
+# CONFIG_NFP_DEBUG is not set
+
+$ ls -la /lib/firmware/netronome/
+total 56
+drwxr-xr-x   6 root root  4096 Jun 13 12:57 .
+drwxr-xr-x 100 root root 36864 Sep 12 06:16 ..
+drwxr-xr-x   2 root root  4096 Jun 13 12:57 bpf
+drwxr-xr-x   2 root root  4096 Jun 13 12:57 flower
+drwxr-xr-x   2 root root  4096 Jun 13 12:57 nic
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0058-0011_2x40.nffw.zst -> nic/nic_AMDA0058-0011_2x40.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0058-0012_2x40.nffw.zst -> nic/nic_AMDA0058-0012_2x40.nffw.zst
+lrwxrwxrwx   1 root root    36 Apr 15  2026 nic_AMDA0078-0011_1x100.nffw.zst -> nic/nic_AMDA0078-0011_1x100.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0081-0001_1x40.nffw.zst -> nic/nic_AMDA0081-0001_1x40.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0081-0001_4x10.nffw.zst -> nic/nic_AMDA0081-0001_4x10.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0096-0001_2x10.nffw.zst -> nic/nic_AMDA0096-0001_2x10.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0097-0001_2x40.nffw.zst -> nic/nic_AMDA0097-0001_2x40.nffw.zst
+lrwxrwxrwx   1 root root    40 Apr 15  2026 nic_AMDA0097-0001_4x10_1x40.nffw.zst -> nic/nic_AMDA0097-0001_4x10_1x40.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0097-0001_8x10.nffw.zst -> nic/nic_AMDA0097-0001_8x10.nffw.zst
+lrwxrwxrwx   1 root root    40 Apr 15  2026 nic_AMDA0099-0001_1x10_1x25.nffw.zst -> nic/nic_AMDA0099-0001_1x10_1x25.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0099-0001_2x10.nffw.zst -> nic/nic_AMDA0099-0001_2x10.nffw.zst
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0099-0001_2x25.nffw.zst -> nic/nic_AMDA0099-0001_2x25.nffw.zst
+drwxr-xr-x   2 root root  4096 Jun 13 12:57 nic-sriov
+[rc=0]
+
+$ firmware tree
+/lib/firmware/netronome/ -> 
+/lib/firmware/netronome/bpf -> 
+/lib/firmware/netronome/bpf/nic_AMDA0099-0001_1x10_1x25.nffw.zst -> 
+/lib/firmware/netronome/bpf/nic_AMDA0099-0001_2x10.nffw.zst -> 
+/lib/firmware/netronome/bpf/nic_AMDA0099-0001_2x25.nffw.zst -> 
+/lib/firmware/netronome/flower -> 
+/lib/firmware/netronome/flower/nic_AMDA0099-0001_1x10_1x25.nffw.zst -> nic_AMDA0099.nffw.zst
+/lib/firmware/netronome/flower/nic_AMDA0099-0001_2x10.nffw.zst -> nic_AMDA0099.nffw.zst
+/lib/firmware/netronome/flower/nic_AMDA0099-0001_2x25.nffw.zst -> nic_AMDA0099.nffw.zst
+/lib/firmware/netronome/flower/nic_AMDA0099.nffw.zst -> 
+/lib/firmware/netronome/nic -> 
+/lib/firmware/netronome/nic_AMDA0099-0001_1x10_1x25.nffw.zst -> nic/nic_AMDA0099-0001_1x10_1x25.nffw.zst
+/lib/firmware/netronome/nic_AMDA0099-0001_2x10.nffw.zst -> nic/nic_AMDA0099-0001_2x10.nffw.zst
+/lib/firmware/netronome/nic_AMDA0099-0001_2x25.nffw.zst -> nic/nic_AMDA0099-0001_2x25.nffw.zst
+/lib/firmware/netronome/nic/nic_AMDA0099-0001_1x10_1x25.nffw.zst -> 
+/lib/firmware/netronome/nic/nic_AMDA0099-0001_2x10.nffw.zst -> 
+/lib/firmware/netronome/nic/nic_AMDA0099-0001_2x25.nffw.zst -> 
+/lib/firmware/netronome/nic-sriov -> 
+/lib/firmware/netronome/nic-sriov/nic_AMDA0099-0001_1x10_1x25.nffw.zst -> 
+/lib/firmware/netronome/nic-sriov/nic_AMDA0099-0001_2x10.nffw.zst -> 
+/lib/firmware/netronome/nic-sriov/nic_AMDA0099-0001_2x25.nffw.zst -> 
+
+$ modprobe.d nfp
+
+$ dpkg -l linux-firmware
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name           Version                          Architecture Description
++++-==============-================================-============-=================================
+ii  linux-firmware 20240318.git3b128b60-0ubuntu2.27 amd64        Firmware for Linux kernel drivers
+[rc=0]
+
+================ NFP KERNEL LOG (sudo -n) ================
+
+$ sudo -n dmesg | grep -i nfp
+[    2.796447] nfp: NFP PCIe Driver, Copyright (C) 2014-2020 Netronome Systems
+[    2.796829] nfp: NFP PCIe Driver, Copyright (C) 2021-2022 Corigine Inc.
+[    2.797116] nfp 0000:05:00.0: enabling device (0000 -> 0002)
+[    2.797420] nfp 0000:05:00.0: Network Flow Processor NFP4000/NFP5000/NFP6000 PCIe Card Probe
+[    2.797648] nfp 0000:05:00.0: 16.000 Gb/s available PCIe bandwidth, limited by 5.0 GT/s PCIe x4 link at 0000:02:04.0 (capable of 31.504 Gb/s with 8.0 GT/s PCIe x4 link)
+[    2.798135] nfp 0000:05:00.0: RESERVED BARs: 0.0: General/MSI-X SRAM, 0.1: PCIe XPB/MSI-X PBA, 0.4: Explicit0, 0.5: Explicit1, free: 20/24
+[    2.798662] nfp 0000:05:00.0: Model: 0x62000010, SN: 00:15:4d:13:88:6f, Ifc: 0x10ff
+[    2.809392] nfp 0000:05:00.0: Assembly: <uklonjeno> CPLD: 0x3030000
+[   17.816497] nfp 0000:05:00.0: nfp: waiting for NFP resource nfp.sp
+[   27.915456] nfp 0000:05:00.0: BSP: ffffff.020025.020070
+[   27.915959] nfp 0000:05:00.0: nfp: Looking for firmware file in order of priority:
+[   27.916489] nfp 0000:05:00.0: nfp:   netronome/serial-<uklonjeno>.nffw: not found
+[   27.916984] nfp 0000:05:00.0: nfp:   netronome/pci-0000:05:00.0.nffw: not found
+[   27.923271] nfp 0000:05:00.0: nfp:   netronome/nic_AMDA0099-0001_2x10.nffw: found
+[   27.923742] nfp 0000:05:00.0: Soft-resetting the NFP
+[   36.375437] nfp 0000:05:00.0: Finished loading FW image
+[   36.406556] nfp 0000:05:00.0 eth0: NFP-6xxx Netdev: TxQs=16/32 RxQs=4/32
+[   36.407064] nfp 0000:05:00.0 eth0: VER: 0.0.3.5, Maximum supported MTU: 9216
+[   36.407488] nfp 0000:05:00.0 eth0: CAP: 0xeb040633 PROMISC RXCSUM TXCSUM GATHER TSO1 RSS2 IRQMOD VXLAN NVGRE RXCSUM_COMPLETE LIVE_ADDR 
+[   36.409875] nfp 0000:05:00.0 eth1: NFP-6xxx Netdev: TxQs=16/31 RxQs=4/31
+[   36.410358] nfp 0000:05:00.0 eth1: VER: 0.0.3.5, Maximum supported MTU: 9216
+[   36.410818] nfp 0000:05:00.0 eth1: CAP: 0xeb040633 PROMISC RXCSUM TXCSUM GATHER TSO1 RSS2 IRQMOD VXLAN NVGRE RXCSUM_COMPLETE LIVE_ADDR 
+[   36.414594] nfp 0000:05:00.0 enp5s0np0: renamed from eth0
+[   36.425265] nfp 0000:05:00.0 enp5s0np1: renamed from eth1
+[   39.070920] nfp 0000:05:00.0 enp5s0np0: Change ring size: RxQ 4096->32768, TxQ 4096->32768
+[   42.891025] nfp 0000:05:00.0 enp5s0np0: Change ring size: RxQ 32768->262144, TxQ 32768->262144
+[   42.908032] nfp 0000:05:00.0 enp5s0np0: Feature change 0x1001801c514833 -> 0x1001801c594833 (changed=0x80000)
+[10922.116548] nfp 0000:05:00.0 enp5s0np1: entered allmulticast mode
+[10922.116666] nfp 0000:05:00.0 enp5s0np1: entered promiscuous mode
+[10922.119229] nfp 0000:05:00.0 enp5s0np1: RV00: irq=079/020
+[10922.119277] nfp 0000:05:00.0 enp5s0np1: RV01: irq=080/021
+[10922.119305] nfp 0000:05:00.0 enp5s0np1: RV02: irq=081/022
+[10922.119332] nfp 0000:05:00.0 enp5s0np1: RV03: irq=082/023
+[10922.119359] nfp 0000:05:00.0 enp5s0np1: RV04: irq=083/024
+[10922.119388] nfp 0000:05:00.0 enp5s0np1: RV05: irq=084/025
+[10922.119413] nfp 0000:05:00.0 enp5s0np1: RV06: irq=085/026
+[10922.119438] nfp 0000:05:00.0 enp5s0np1: RV07: irq=086/027
+[10922.119464] nfp 0000:05:00.0 enp5s0np1: RV08: irq=087/028
+[10922.119489] nfp 0000:05:00.0 enp5s0np1: RV09: irq=088/029
+[10922.119516] nfp 0000:05:00.0 enp5s0np1: RV10: irq=089/030
+[10922.119542] nfp 0000:05:00.0 enp5s0np1: RV11: irq=090/031
+[10922.119568] nfp 0000:05:00.0 enp5s0np1: RV12: irq=091/032
+[10922.119593] nfp 0000:05:00.0 enp5s0np1: RV13: irq=092/033
+[10922.119618] nfp 0000:05:00.0 enp5s0np1: RV14: irq=093/034
+[10922.119646] nfp 0000:05:00.0 enp5s0np1: RV15: irq=094/035
+[10924.230663] nfp 0000:05:00.0 enp5s0np0: entered allmulticast mode
+[10924.230771] nfp 0000:05:00.0 enp5s0np0: entered promiscuous mode
+[10924.233258] nfp 0000:05:00.0 enp5s0np0: RV00: irq=061/002
+[10924.233287] nfp 0000:05:00.0 enp5s0np0: RV01: irq=062/003
+[10924.233314] nfp 0000:05:00.0 enp5s0np0: RV02: irq=063/004
+[10924.233343] nfp 0000:05:00.0 enp5s0np0: RV03: irq=064/005
+[10924.233370] nfp 0000:05:00.0 enp5s0np0: RV04: irq=065/006
+[10924.233397] nfp 0000:05:00.0 enp5s0np0: RV05: irq=066/007
+[10924.233423] nfp 0000:05:00.0 enp5s0np0: RV06: irq=067/008
+[10924.233448] nfp 0000:05:00.0 enp5s0np0: RV07: irq=068/009
+[10924.233473] nfp 0000:05:00.0 enp5s0np0: RV08: irq=069/010
+[10924.233498] nfp 0000:05:00.0 enp5s0np0: RV09: irq=070/011
+[10924.233526] nfp 0000:05:00.0 enp5s0np0: RV10: irq=071/012
+[10924.233551] nfp 0000:05:00.0 enp5s0np0: RV11: irq=072/013
+[10924.233578] nfp 0000:05:00.0 enp5s0np0: RV12: irq=073/014
+
+================ TC STATE ================
+
+$ lsmod
+Module                  Size  Used by
+nf_conntrack_netlink    61440  0
+ib_core               507904  0
+br_netfilter           32768  0
+xt_conntrack           12288  1
+xt_MASQUERADE          16384  1
+xfrm_user              61440  1
+xfrm_algo              16384  1 xfrm_user
+xt_set                 20480  0
+ip_set                 61440  1 xt_set
+nft_chain_nat          12288  5
+xt_addrtype            12288  4
+nft_compat             20480  6
+nf_tables             380928  57 nft_compat,nft_chain_nat
+vxlan                 155648  0
+ip6_udp_tunnel         16384  1 vxlan
+udp_tunnel             32768  1 vxlan
+overlay               212992  7
+cpuid                  12288  0
+nfnetlink_cttimeout    16384  0
+veth                   45056  0
+bridge                425984  1 br_netfilter
+stp                    12288  1 bridge
+llc                    16384  2 bridge,stp
+qrtr                   53248  2
+openvswitch           217088  18
+nsh                    12288  1 openvswitch
+nf_conncount           24576  1 openvswitch
+nf_nat                 61440  3 openvswitch,nft_chain_nat,xt_MASQUERADE
+nf_conntrack          200704  7 xt_conntrack,nf_nat,nfnetlink_cttimeout,openvswitch,nf_conntrack_netlink,nf_conncount,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+cfg80211             1368064  0
+intel_rapl_msr         20480  0
+binfmt_misc            24576  1
+intel_rapl_common      40960  1 intel_rapl_msr
+nls_iso8859_1          12288  1
+nouveau              3096576  0
+snd_hda_codec_realtek   212992  1
+snd_hda_codec_generic   122880  1 snd_hda_codec_realtek
+snd_hda_codec_hdmi     94208  1
+snd_hda_intel          61440  0
+edac_mce_amd           28672  0
+snd_intel_dspcfg       36864  1 snd_hda_intel
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+mxm_wmi                12288  1 nouveau
+drm_gpuvm              45056  1 nouveau
+drm_exec               12288  2 drm_gpuvm,nouveau
+snd_hda_codec         204800  4 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec_realtek
+ucsi_ccg               24576  0
+kvm_amd               212992  0
+gpu_sched              61440  1 nouveau
+typec_ucsi             61440  1 ucsi_ccg
+drm_ttm_helper         12288  1 nouveau
+typec                 106496  1 typec_ucsi
+snd_hda_core          139264  5 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_codec_realtek
+ttm                   110592  2 drm_ttm_helper,nouveau
+snd_hwdep              20480  1 snd_hda_codec
+kvm                  1404928  1 kvm_amd
+drm_display_helper    237568  1 nouveau
+snd_pcm               192512  4 snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_core
+cec                    94208  1 drm_display_helper
+snd_timer              49152  1 snd_pcm
+gigabyte_wmi           12288  0
+rc_core                73728  1 cec
+irqbypass              12288  1 kvm
+snd                   143360  8 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_hda_codec_realtek,snd_timer,snd_pcm
+i2c_algo_bit           16384  1 nouveau
+i2c_nvidia_gpu         12288  0
+rapl                   20480  0
+wmi_bmof               12288  0
+ccp                   147456  4 kvm_amd
+video                  77824  1 nouveau
+soundcore              16384  1 snd
+i2c_ccgx_ucsi          12288  1 i2c_nvidia_gpu
+i2c_piix4              32768  0
+k10temp                16384  0
+gpio_amdpt             16384  0
+mac_hid                12288  0
+tcp_bbr                20480  20
+sch_fq_codel           24576  34
+dm_multipath           45056  0
+msr                    12288  0
+efi_pstore             12288  0
+nfnetlink              20480  12 nft_compat,nfnetlink_cttimeout,nf_conntrack_netlink,nf_tables,ip_set
+dmi_sysfs              24576  0
+ip_tables              32768  0
+x_tables               65536  6 xt_conntrack,nft_compat,xt_addrtype,xt_set,ip_tables,xt_MASQUERADE
+autofs4                57344  2
+btrfs                2060288  0
+blake2b_generic        24576  0
+raid10                 77824  0
+raid456               196608  0
+async_raid6_recov      20480  1 raid456
+async_memcpy           16384  2 raid456,async_raid6_recov
+async_pq               20480  2 raid456,async_raid6_recov
+async_xor              16384  3 async_pq,raid456,async_raid6_recov
+async_tx               16384  5 async_pq,async_memcpy,async_xor,raid456,async_raid6_recov
+xor                    20480  2 async_xor,btrfs
+raid6_pq              126976  4 async_pq,btrfs,raid456,async_raid6_recov
+libcrc32c              12288  6 nf_conntrack,nf_nat,openvswitch,btrfs,nf_tables,raid456
+raid1                  61440  0
+raid0                  24576  0
+hid_generic            12288  0
+usbhid                 77824  0
+hid                   180224  2 usbhid,hid_generic
+crct10dif_pclmul       12288  1
+crc32_pclmul           12288  0
+polyval_clmulni        12288  0
+polyval_generic        12288  1 polyval_clmulni
+ghash_clmulni_intel    16384  0
+sha256_ssse3           32768  0
+nfp                   708608  0
+sha1_ssse3             32768  0
+r8169                 118784  0
+tls                   155648  1 nfp
+realtek                36864  1
+ahci                   49152  2
+xhci_pci               24576  0
+libahci                53248  1 ahci
+xhci_pci_renesas       20480  1 xhci_pci
+wmi                    28672  5 video,gigabyte_wmi,wmi_bmof,mxm_wmi,nouveau
+aesni_intel           356352  0
+crypto_simd            16384  1 aesni_intel
+cryptd                 24576  2 crypto_simd,ghash_clmulni_intel
+[rc=0]
+
+$ lsmod filter
+openvswitch           217088  18
+nf_conntrack          200704  7 xt_conntrack,nf_nat,nfnetlink_cttimeout,openvswitch,nf_conntrack_netlink,nf_conncount,xt_MASQUERADE
+nfp                   708608  0
+
+$ sudo -n tc qdisc show dev enp5s0np0
+qdisc mq 0: root 
+qdisc fq_codel 0: parent :10 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :f limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :e limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :d limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :c limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :b limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :a limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :9 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :8 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :7 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :6 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :5 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :4 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :3 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :1 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+[rc=0]
+
+$ sudo -n tc -s filter show dev enp5s0np0 ingress
+[rc=0]
+
+$ ethtool -k enp5s0np0 (all)
+Features for enp5s0np0:
+rx-checksumming: on
+tx-checksumming: on
+	tx-checksum-ipv4: on
+	tx-checksum-ip-generic: off [fixed]
+	tx-checksum-ipv6: on
+	tx-checksum-fcoe-crc: off [fixed]
+	tx-checksum-sctp: off [fixed]
+scatter-gather: on
+	tx-scatter-gather: on
+	tx-scatter-gather-fraglist: off [fixed]
+tcp-segmentation-offload: on
+	tx-tcp-segmentation: on
+	tx-tcp-ecn-segmentation: off [fixed]
+	tx-tcp-mangleid-segmentation: on
+	tx-tcp6-segmentation: on
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]
+rx-vlan-offload: off [fixed]
+tx-vlan-offload: off [fixed]
+ntuple-filters: off [fixed]
+receive-hashing: on
+highdma: on
+rx-vlan-filter: off [fixed]
+vlan-challenged: off [fixed]
+tx-lockless: off [fixed]
+netns-local: off [fixed]
+tx-gso-robust: off [fixed]
+tx-fcoe-segmentation: off [fixed]
+tx-gre-segmentation: on
+tx-gre-csum-segmentation: off [fixed]
+tx-ipxip4-segmentation: off [fixed]
+tx-ipxip6-segmentation: off [fixed]
+tx-udp_tnl-segmentation: on
+tx-udp_tnl-csum-segmentation: on
+tx-gso-partial: on
+tx-tunnel-remcsum-segmentation: off [fixed]
+tx-sctp-segmentation: off [fixed]
+tx-esp-segmentation: off [fixed]
+tx-udp-segmentation: off [fixed]
+tx-gso-list: off [fixed]
+fcoe-mtu: off [fixed]
+tx-nocache-copy: off
+loopback: off [fixed]
+rx-fcs: off [fixed]
+rx-all: off [fixed]
+tx-vlan-stag-hw-insert: off [fixed]
+rx-vlan-stag-hw-parse: off [fixed]
+rx-vlan-stag-filter: off [fixed]
+l2-fwd-offload: off [fixed]
+hw-tc-offload: off [fixed]
+esp-hw-offload: off [fixed]
+esp-tx-csum-hw-offload: off [fixed]
+rx-udp_tunnel-port-offload: on
+tls-hw-tx-offload: off [fixed]
+tls-hw-rx-offload: off [fixed]
+rx-gro-hw: off [fixed]
+tls-hw-record: off [fixed]
+rx-gro-list: off
+macsec-hw-offload: off [fixed]
+rx-udp-gro-forwarding: off
+hsr-tag-ins-offload: off [fixed]
+hsr-tag-rm-offload: off [fixed]
+hsr-fwd-offload: off [fixed]
+hsr-dup-offload: off [fixed]
+
+$ ethtool -l / -g enp5s0np0
+Channel parameters for enp5s0np0:
+Pre-set maximums:
+RX:		16
+TX:		16
+Other:		2
+Combined:	16
+Current hardware settings:
+RX:		0
+TX:		12
+Other:		2
+Combined:	4
+Ring parameters for enp5s0np0:
+Pre-set maximums:
+RX:			262144
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			262144
+TX push buff len:	n/a
+Current hardware settings:
+RX:			262144
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			262144
+RX Buf Len:		n/a
+CQE Size:		n/a
+TX Push:		off
+RX Push:		off
+TX push buff len:	n/a
+TCP data split:		n/a
+
+$ ip link xdp state
+
+$ sudo -n bpftool net show
+xdp:
+
+tc:
+
+flow_dissector:
+
+netfilter:
+
+[rc=0]
+
+$ sudo -n bpftool feature probe dev enp5s0np0
+Scanning system call availability...
+bpf() syscall is available
+
+Scanning eBPF program types...
+eBPF program_type sched_cls is NOT available
+eBPF program_type xdp is NOT available
+
+Scanning eBPF map types...
+eBPF map_type hash is NOT available
+eBPF map_type array is NOT available
+
+Scanning eBPF helper functions...
+eBPF helpers supported for program type sched_cls:
+	Program type not supported
+eBPF helpers supported for program type xdp:
+	Program type not supported
+
+Scanning miscellaneous eBPF features...
+Large program size limit is NOT available
+Bounded loop support is NOT available
+ISA extension v2 is NOT available
+ISA extension v3 is NOT available
+
+[rc=0]
+
+================ OVS PER CONTAINER ================
+
+$ vswitchd process -> cgroup
+pid 452336: start=Sat Oct 24 06:23:28 2026 cg=0::/system.slice/ovs-vswitchd.service
+pid 1003255: start=Sat Oct 31 14:36:45 2026 cg=0::/system.slice/docker-1e59a605fcbccca982aaef358ff2db283070b79830ff9e81cf49c3a3b836754c.scope
+pid 1003431: start=Sat Oct 31 14:36:45 2026 cg=0::/system.slice/docker-3d61e9e1cb526127a5526a59c96cdd212b96bb2e56a5415dd41a20d20a07f417.scope
+pid 1003626: start=Sat Oct 31 14:36:45 2026 cg=0::/system.slice/docker-fef595c34eee6729cb5d2f316971980ca6844e8931271d99d31c2e28bca66701.scope
+
+---- ovs-tier0 ----
+pid in host: 2261766  netmode: host cpuset:  nanocpus: 0 cpuquota: 0
+ovs-vsctl (Open vSwitch) 3.3.9
+other_config: ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+2026-11-04T07:02:52Z|00001|daemon_unix|WARN|/var/run/openvswitch/ovs-vswitchd.pid: open: No such file or directory
+ovs-appctl: cannot read pidfile "/var/run/openvswitch/ovs-vswitchd.pid" (No such file or directory)
+offloaded flows: 2
+nonoffloaded flows: 2
+2026-11-04T07:02:52Z|00001|daemon_unix|WARN|/var/run/openvswitch/ovs-vswitchd.pid: open: No such file or directory
+ovs-appctl: cannot read pidfile "/var/run/openvswitch/ovs-vswitchd.pid" (No such file or directory)
+
+---- ovs-1 ----
+pid in host: 1003204  netmode: none cpuset: 0-15 nanocpus: 0 cpuquota: 0
+ovs-vsctl (Open vSwitch) 3.3.9
+other_config: {}
+8ae8c222-bfde-4401-a599-ce7ceb585ad5
+    Bridge br0-1
+        fail_mode: secure
+        Port s-svc1
+            Interface s-svc1
+        Port uplink0
+            Interface uplink0
+        Port br0-1
+            Interface br0-1
+                type: internal
+system@ovs-system: hit:19 missed:8238
+  br0-1:
+    br0-1 65534/1: (internal)
+    s-svc1 2/3: (system)
+    uplink0 1/2: (system)
+offloaded flows: 0
+nonoffloaded flows: 0
+system@ovs-system:
+  flows         : (current 0) (avg 0) (max 6) (limit 10000)
+  dump duration : 1ms
+  ufid enabled : true
+
+  18: (keys 0)
+
+---- ovs-2 ----
+pid in host: 1003331  netmode: none cpuset: 0-15 nanocpus: 0 cpuquota: 0
+ovs-vsctl (Open vSwitch) 3.3.9
+other_config: {}
+a3376525-f0dc-4788-aa92-2cd52f743eeb
+    Bridge br0-2
+        fail_mode: secure
+        Port uplink0
+            Interface uplink0
+        Port br0-2
+            Interface br0-2
+                type: internal
+        Port s-svc2
+            Interface s-svc2
+system@ovs-system: hit:19 missed:8238
+  br0-2:
+    br0-2 65534/1: (internal)
+    s-svc2 2/3: (system)
+    uplink0 1/2: (system)
+offloaded flows: 0
+nonoffloaded flows: 0
+system@ovs-system:
+  flows         : (current 0) (avg 0) (max 6) (limit 10000)
+  dump duration : 1ms
+  ufid enabled : true
+
+  18: (keys 0)
+
+---- ovs-3 ----
+pid in host: 1003533  netmode: none cpuset: 0-15 nanocpus: 0 cpuquota: 0
+ovs-vsctl (Open vSwitch) 3.3.9
+other_config: {}
+c03d47ce-8be5-4e34-9087-fef413af7dd6
+    Bridge br0-3
+        fail_mode: secure
+        Port uplink0
+            Interface uplink0
+        Port br0-3
+            Interface br0-3
+                type: internal
+        Port s-svc3
+            Interface s-svc3
+system@ovs-system: hit:19 missed:8238
+  br0-3:
+    br0-3 65534/1: (internal)
+    s-svc3 2/3: (system)
+    uplink0 1/2: (system)
+offloaded flows: 0
+nonoffloaded flows: 0
+system@ovs-system:
+  flows         : (current 0) (avg 0) (max 6) (limit 10000)
+  dump duration : 1ms
+  ufid enabled : true
+
+  18: (keys 0)
+
+================ TENANT WIRING ================
+
+$ ip netns exec ovs-1 ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ovs-system       DOWN           
+br0-1            UNKNOWN        fe80::e0fc:b9ff:fe48:e4b/64 
+uplink0@if137    UP             fe80::48a0:3dff:fe3c:261c/64 
+s-svc1@if20      UP             fe80::983a:3bff:fe65:2ca0/64 
+
+$ ip netns exec ovs-2 ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ovs-system       DOWN           
+br0-2            UNKNOWN        fe80::983e:a5ff:fe44:d041/64 
+uplink0@if138    UP             fe80::b851:cff:feef:74aa/64 
+s-svc2@if18      UP             fe80::acfd:cbff:fe3d:a40/64 
+
+$ ip netns exec ovs-3 ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ovs-system       DOWN           
+br0-3            UNKNOWN        fe80::1016:beff:fed1:84f/64 
+uplink0@if139    UP             fe80::30d6:bbff:fe20:deb0/64 
+s-svc3@if18      UP             fe80::b3:63ff:fe66:bbb8/64 
+svc1: netmode=none
+svc2: netmode=none
+svc3: netmode=none
+
+================ SENSOR SAMPLE (unprivileged, two reads 1 s apart) ================
+drwxr-xr-x 2 root root    0 Nov  4 07:02 power
+-r--r--r-- 1 root root 4096 Oct  8 15:29 power1_input
+-r--r--r-- 1 root root 4096 Oct  8 15:29 power1_max
+-r--r--r-- 1 root root 4096 Oct  8 15:29 power2_input
+-r--r--r-- 1 root root 4096 Oct  8 15:29 power3_input
+-r--r--r-- 1 root root 4096 Oct  8 15:29 temp1_crit
+-r--r--r-- 1 root root 4096 Oct  8 15:29 temp1_input
+-r--r--r-- 1 root root 4096 Oct  8 15:29 temp1_max
+nfp temp1=56000 power1=11747821 power2=10318561 power3=1446690 labels=
+rapl pkg=2499969515 core=11200293552
+nfp temp1=56000 power1=11790149 power2=10318561 power3=1446690 labels=
+rapl pkg=2518992839 core=11200463404
+
+Addendum finished: 2026-11-04T07:02:57+00:00

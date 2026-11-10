@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/opt/trex/trex_bw.py", line 22, in <module>
+    c.resolve(ports=[0])
+  File "/opt/trex/automation/trex_control_plane/interactive/trex/common/trex_api_annotators.py", line 51, in wrap2
+    ret = f(*args, **kwargs)
+  File "/opt/trex/automation/trex_control_plane/interactive/trex/common/trex_client.py", line 2347, in resolve
+    raise TRexError('Could not resolve following ports: %s' % failed)
+trex.common.trex_exceptions.TRexError: Could not resolve following ports: [0]

@@ -1,0 +1,30 @@
+### of_1g_1518 1793916299.840740080
+tenant 1 pass_pkts 4940708 pass_bytes 7480231912 drop_pkts 0 drop_bytes 0
+### of_2g5_1518 1793916394.692335217
+tenant 1 pass_pkts 17292477 pass_bytes 26180810178 drop_pkts 0 drop_bytes 0
+### of_5g_1518 1793916490.124753884
+tenant 1 pass_pkts 41996015 pass_bytes 63581966710 drop_pkts 0 drop_bytes 0
+### of_5g5_1518 1793916584.370197426
+tenant 1 pass_pkts 69170037 pass_bytes 104723436018 drop_pkts 0 drop_bytes 0
+### of_64b_500k 1793916677.904291797
+tenant 1 pass_pkts 99170246 pass_bytes 106523448558 drop_pkts 0 drop_bytes 0
+### of_3t_1518 1793916774.495636021
+tenant 1 pass_pkts 107717693 pass_bytes 119464283316 drop_pkts 0 drop_bytes 0
+tenant 2 pass_pkts 8547447 pass_bytes 12940834758 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 8547447 pass_bytes 12940834758 drop_pkts 0 drop_bytes 0
+### of_3t_64b 1793916871.739697307
+tenant 1 pass_pkts 122717688 pass_bytes 120364283016 drop_pkts 0 drop_bytes 0
+tenant 2 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+### of_drop50_1518 1793916967.431119983
+tenant 1 pass_pkts 136306129 pass_bytes 140937182690 drop_pkts 13585581 drop_bytes 20568569634
+tenant 2 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+### of_drop100_1518 1793917061.109992020
+tenant 1 pass_pkts 136306129 pass_bytes 140937182690 drop_pkts 40759603 drop_bytes 61710038942
+tenant 2 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+### of_drop100_64b 1793917154.531761598
+tenant 1 pass_pkts 136306129 pass_bytes 140937182690 drop_pkts 70759812 drop_bytes 63510051482
+tenant 2 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0
+tenant 3 pass_pkts 23547442 pass_bytes 13840834458 drop_pkts 0 drop_bytes 0

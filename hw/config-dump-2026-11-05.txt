@@ -1,0 +1,703 @@
+
+################ datum i kernel
+Thu Nov  5 09:46:25 PM UTC 2026
+6.8.0-142-generic
+BOOT_IMAGE=/boot/vmlinuz-6.8.0-142-generic root=UUID=<uklonjeno> ro
+
+################ firmware
+$ ethtool -i enp5s0np0
+driver: nfp
+version: 6.8.0-142-generic
+firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf
+expansion-rom-version: 
+bus-info: 0000:05:00.0
+supports-statistics: yes
+supports-test: yes
+supports-eeprom-access: yes
+supports-register-dump: yes
+supports-priv-flags: no
+lrwxrwxrwx   1 root root    35 Apr 15  2026 nic_AMDA0099-0001_2x10.nffw.zst -> nic/nic_AMDA0099-0001_2x10.nffw.zst
+lrwxrwxrwx   1 root root    35 Nov  5 21:09 pci-0000:05:00.0.nffw.zst -> bpf/nic_AMDA0099-0001_2x10.nffw.zst
+pci/0000:05:00.0:
+  driver nfp
+  serial_number <uklonjeno>
+  versions:
+      fixed:
+        board.id AMDA0099-0001
+        board.rev 11
+        board.manufacture SMC
+        board.model carbon
+
+################ ethtool
+$ ethtool -g enp5s0np0
+Ring parameters for enp5s0np0:
+Pre-set maximums:
+RX:			262144
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			262144
+TX push buff len:	n/a
+Current hardware settings:
+RX:			262144
+RX Mini:		n/a
+RX Jumbo:		n/a
+TX:			262144
+RX Buf Len:		n/a
+CQE Size:		n/a
+TX Push:		off
+RX Push:		off
+TX push buff len:	n/a
+TCP data split:		n/a
+$ ethtool -l enp5s0np0
+Channel parameters for enp5s0np0:
+Pre-set maximums:
+RX:		16
+TX:		16
+Other:		2
+Combined:	16
+Current hardware settings:
+RX:		0
+TX:		12
+Other:		2
+Combined:	4
+$ ethtool -c enp5s0np0
+Coalesce parameters for enp5s0np0:
+Adaptive RX: on  TX: on
+stats-block-usecs:	n/a
+sample-interval:	n/a
+pkt-rate-low:		n/a
+pkt-rate-high:		n/a
+
+rx-usecs:	50
+rx-frames:	64
+rx-usecs-irq:	n/a
+rx-frames-irq:	n/a
+
+tx-usecs:	50
+tx-frames:	64
+tx-usecs-irq:	n/a
+tx-frames-irq:	n/a
+
+rx-usecs-low:	n/a
+rx-frame-low:	n/a
+tx-usecs-low:	n/a
+tx-frame-low:	n/a
+
+rx-usecs-high:	n/a
+rx-frame-high:	n/a
+tx-usecs-high:	n/a
+tx-frame-high:	n/a
+
+CQE mode RX: n/a  TX: n/a
+
+tx-aggr-max-bytes:	n/a
+tx-aggr-max-frames:	n/a
+tx-aggr-time-usecs	n/a
+
+$ ethtool -k enp5s0np0
+Features for enp5s0np0:
+rx-checksumming: on
+tx-checksumming: on
+	tx-checksum-ipv4: on
+	tx-checksum-ip-generic: off [fixed]
+	tx-checksum-ipv6: on
+	tx-checksum-fcoe-crc: off [fixed]
+	tx-checksum-sctp: off [fixed]
+scatter-gather: on
+	tx-scatter-gather: on
+	tx-scatter-gather-fraglist: off [fixed]
+tcp-segmentation-offload: on
+	tx-tcp-segmentation: on
+	tx-tcp-ecn-segmentation: off [fixed]
+	tx-tcp-mangleid-segmentation: on
+	tx-tcp6-segmentation: on
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]
+rx-vlan-offload: off [fixed]
+tx-vlan-offload: off [fixed]
+ntuple-filters: off [fixed]
+receive-hashing: on
+highdma: on
+rx-vlan-filter: off [fixed]
+vlan-challenged: off [fixed]
+tx-lockless: off [fixed]
+netns-local: off [fixed]
+tx-gso-robust: off [fixed]
+tx-fcoe-segmentation: off [fixed]
+tx-gre-segmentation: off [fixed]
+tx-gre-csum-segmentation: off [fixed]
+tx-ipxip4-segmentation: off [fixed]
+tx-ipxip6-segmentation: off [fixed]
+tx-udp_tnl-segmentation: off [fixed]
+tx-udp_tnl-csum-segmentation: off [fixed]
+tx-gso-partial: off [fixed]
+tx-tunnel-remcsum-segmentation: off [fixed]
+tx-sctp-segmentation: off [fixed]
+tx-esp-segmentation: off [fixed]
+tx-udp-segmentation: off [fixed]
+tx-gso-list: off [fixed]
+fcoe-mtu: off [fixed]
+tx-nocache-copy: off
+loopback: off [fixed]
+rx-fcs: off [fixed]
+rx-all: off [fixed]
+tx-vlan-stag-hw-insert: off [fixed]
+rx-vlan-stag-hw-parse: off [fixed]
+rx-vlan-stag-filter: off [fixed]
+l2-fwd-offload: off [fixed]
+hw-tc-offload: off
+esp-hw-offload: off [fixed]
+esp-tx-csum-hw-offload: off [fixed]
+rx-udp_tunnel-port-offload: off [fixed]
+tls-hw-tx-offload: off [fixed]
+tls-hw-rx-offload: off [fixed]
+rx-gro-hw: off [fixed]
+tls-hw-record: off [fixed]
+rx-gro-list: off
+macsec-hw-offload: off [fixed]
+rx-udp-gro-forwarding: off
+hsr-tag-ins-offload: off [fixed]
+hsr-tag-rm-offload: off [fixed]
+hsr-fwd-offload: off [fixed]
+hsr-dup-offload: off [fixed]
+$ ethtool -a enp5s0np0
+Pause parameters for enp5s0np0:
+Autonegotiate:	off
+RX:		off
+TX:		off
+
+$ ethtool -x enp5s0np0
+
+RX flow hash indirection table for enp5s0np0 with 4 RX ring(s):
+    0:      0     1     2     3     0     1     2     3
+    8:      0     1     2     3     0     1     2     3
+   16:      0     1     2     3     0     1     2     3
+   24:      0     1     2     3     0     1     2     3
+   32:      0     1     2     3     0     1     2     3
+   40:      0     1     2     3     0     1     2     3
+   48:      0     1     2     3     0     1     2     3
+   56:      0     1     2     3     0     1     2     3
+   64:      0     1     2     3     0     1     2     3
+   72:      0     1     2     3     0     1     2     3
+   80:      0     1     2     3     0     1     2     3
+   88:      0     1     2     3     0     1     2     3
+   96:      0     1     2     3     0     1     2     3
+  104:      0     1     2     3     0     1     2     3
+  112:      0     1     2     3     0     1     2     3
+  120:      0     1     2     3     0     1     2     3
+RSS hash key:
+bb:4f:c3:f3
+RSS hash function:
+    toeplitz: off
+    xor: off
+    crc32: on
+$ ethtool -n enp5s0np0
+rxclass: Cannot get RX class rules: Operation not supported
+RX classification rule retrieval failed
+4 RX rings available
+Total 0 rules
+
+$ ethtool -u enp5s0np0
+rxclass: Cannot get RX class rules: Operation not supported
+RX classification rule retrieval failed
+4 RX rings available
+Total 0 rules
+
+$ ethtool enp5s0np0
+netlink error: Operation not permitted
+Settings for enp5s0np0:
+	Supported ports: [ FIBRE ]
+	Supported link modes:   Not reported
+	Supported pause frame use: Symmetric
+	Supports auto-negotiation: No
+	Supported FEC modes: None	 BASER
+	Advertised link modes:  Not reported
+	Advertised pause frame use: Symmetric
+	Advertised auto-negotiation: No
+	Advertised FEC modes: BASER
+	Speed: 10000Mb/s
+	Duplex: Full
+	Auto-negotiation: off
+	Port: FIBRE
+	PHYAD: 0
+	Transceiver: internal
+	Link detected: yes
+
+################ statistika greske
+NIC statistics:
+     hw_rx_csum_complete: 246387883
+     rx_tls_decrypted_packets: 183664814
+     dev_rx_discards: 51771993
+     dev_rx_bytes: 220591107498
+     dev_rx_uc_bytes: 220591102038
+     dev_rx_mc_bytes: 480
+     dev_rx_bc_bytes: 4980
+     dev_rx_pkts: 276388092
+     dev_rx_mc_pkts: 6
+     dev_rx_bc_pkts: 83
+     dev_tx_bytes: 86888
+     dev_tx_uc_bytes: 80934
+     dev_tx_mc_bytes: 5576
+     dev_tx_bc_bytes: 378
+     dev_tx_pkts: 330
+     dev_tx_mc_pkts: 64
+     dev_tx_bc_pkts: 9
+     bpf_pass_pkts: 183811353
+     bpf_pass_bytes: 169240017692
+     bpf_app1_pkts: 71008295
+     bpf_app1_bytes: 63886254744
+     mac.rx_octets: 322405925988
+     mac.rx_broadcast_pkts: 83
+     mac.rx_frames_received_ok: 399168380
+     mac.rx_unicast_pkts: 399168291
+     mac.rx_multicast_pkts: 6
+     mac.rx_pkts: 399168380
+     mac.rx_pkts_64_octets: 195001137
+     mac.rx_pkts_65_to_127_octets: 15
+     mac.rx_pkts_1024_to_1518_octets: 204167228
+     mac.tx_octets: 89234
+     mac.tx_broadcast_pkts: 9
+     mac.tx_frames_transmitted_ok: 330
+     mac.tx_unicast_pkts: 257
+     mac.tx_multicast_pkts: 64
+     mac.tx_pkts_64_octets: 57
+     mac.tx_pkts_65_to_127_octets: 152
+     mac.tx_pkts_512_to_1023_octets: 121
+
+################ drugi port
+156: enp5s0np1: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 10000
+    link/ether 00:15:4d:13:88:71 brd ff:ff:ff:ff:ff:ff promiscuity 0  allmulti 0 minmtu 68 maxmtu 9216 addrgenmode eui64 numtxqueues 31 numrxqueues 31 gso_max_size 65536 gso_max_segs 64 tso_max_size 65536 tso_max_segs 64 gro_max_size 65536 portname p1 switchid 00154d13886f parentbus pci parentdev 0000:05:00.0 
+
+################ IRQ
+irq61 ctrl-rxtx-0 affinity=0 eff=0
+irq62 enp5s0np0-lsc affinity=0-15 eff=11
+irq63 enp5s0np0-exn affinity=0-15 eff=10
+irq64 enp5s0np0-rxtx-0 affinity=0 eff=0
+irq65 enp5s0np0-rxtx-1 affinity=1 eff=1
+irq66 enp5s0np0-rxtx-2 affinity=2 eff=2
+irq67 enp5s0np0-rxtx-3 affinity=3 eff=3
+irq68 enp5s0np0-rxtx-4 affinity=4 eff=4
+irq69 enp5s0np0-rxtx-5 affinity=5 eff=5
+irq70 enp5s0np0-rxtx-6 affinity=6 eff=6
+irq71 enp5s0np0-rxtx-7 affinity=7 eff=7
+irq72 enp5s0np0-rxtx-8 affinity=8 eff=8
+irq73 enp5s0np0-rxtx-9 affinity=9 eff=9
+irq74 enp5s0np0-rxtx-10 affinity=10 eff=10
+irq75 enp5s0np0-rxtx-11 affinity=11 eff=11
+irq76 enp5s0np0-rxtx-12 affinity=12 eff=12
+irq77 enp5s0np0-rxtx-13 affinity=13 eff=13
+irq78 enp5s0np0-rxtx-14 affinity=14 eff=14
+irq79 enp5s0np0-rxtx-15 affinity=15 eff=15
+irqbalance: inactive / not-found
+
+################ RPS/XPS/RFS kartica
+rx-0 rps=ffff flow=0
+rx-1 rps=ffff flow=0
+rx-2 rps=ffff flow=0
+rx-3 rps=ffff flow=0
+tx-0 xps=0001
+tx-1 xps=0002
+tx-10 xps=0400
+tx-11 xps=0800
+tx-12 xps=1000
+tx-13 xps=2000
+tx-14 xps=4000
+tx-15 xps=8000
+tx-2 xps=0004
+tx-3 xps=0008
+tx-4 xps=0010
+tx-5 xps=0020
+tx-6 xps=0040
+tx-7 xps=0080
+tx-8 xps=0100
+tx-9 xps=0200
+20
+
+################ MTU, qlen host
+63: ovs-system: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 10000
+64: br-tier0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 10000
+155: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq master ovs-system state UP mode DEFAULT group default qlen 10000
+156: enp5s0np1: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN mode DEFAULT group default qlen 10000
+169: t0-ovs-1@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+170: t0-ovs-2@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+171: t0-ovs-3@if4: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP mode DEFAULT group default qlen 1000
+br-tier0 rps=0000 qlen=10000 gro=on
+t0-ovs-1 rps=0000 qlen=1000 gro=off
+t0-ovs-2 rps=0000 qlen=1000 gro=off
+t0-ovs-3 rps=0000 qlen=1000 gro=off
+
+################ tenant namespace
+## ovs-1
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+ovs-system       DOWN           ee:fe:8d:35:26:d9 <BROADCAST,MULTICAST> 
+br0-1            UNKNOWN        7a:ed:3d:2d:3b:48 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0@if169    UP             a6:80:ba:fc:04:2b <BROADCAST,MULTICAST,UP,LOWER_UP> 
+s-svc1@if2       UP             b2:9e:26:c6:3f:93 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0 mtu=1500 qlen=1000 rps=0000
+s-svc1 mtu=1500 qlen=1000 rps=0000
+br0-1 mtu=1500 qlen=1000 rps=0000
+svc1 mtu=1500 qlen=1000
+cpuset= cpus=0 quota=0 mem=0 privileged=true
+svc cpuset= quota=0 mem=0
+## ovs-2
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+ovs-system       DOWN           7e:78:6a:92:99:b8 <BROADCAST,MULTICAST> 
+br0-2            UNKNOWN        46:0b:19:d8:6b:43 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0@if170    UP             82:c8:7b:08:48:e4 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+s-svc2@if2       UP             3e:6f:fd:01:7f:6c <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0 mtu=1500 qlen=1000 rps=0000
+s-svc2 mtu=1500 qlen=1000 rps=0000
+br0-2 mtu=1500 qlen=1000 rps=0000
+svc2 mtu=1500 qlen=1000
+cpuset= cpus=0 quota=0 mem=0 privileged=true
+svc cpuset= quota=0 mem=0
+## ovs-3
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+ovs-system       DOWN           a2:d4:6d:66:ab:64 <BROADCAST,MULTICAST> 
+br0-3            UNKNOWN        26:f9:ad:bd:bd:47 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0@if171    UP             a2:bb:fe:29:4f:cc <BROADCAST,MULTICAST,UP,LOWER_UP> 
+s-svc3@if2       UP             ba:b4:02:ea:b9:a6 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+uplink0 mtu=1500 qlen=1000 rps=0000
+s-svc3 mtu=1500 qlen=1000 rps=0000
+br0-3 mtu=1500 qlen=1000 rps=0000
+svc3 mtu=1500 qlen=1000
+cpuset= cpus=0 quota=0 mem=0 privileged=true
+svc cpuset= quota=0 mem=0
+
+################ sysctl
+net.core.netdev_max_backlog = 100000
+net.core.netdev_budget = 1000
+net.core.netdev_budget_usecs = 16000
+net.core.rmem_max = 268435456
+net.core.wmem_max = 268435456
+net.core.rmem_default = 33554432
+net.core.wmem_default = 33554432
+net.core.busy_poll = 0
+net.core.busy_read = 0
+net.core.bpf_jit_enable = 1
+sysctl: permission denied on key 'net.core.bpf_jit_harden'
+net.core.rps_sock_flow_entries = 32768
+net.core.dev_weight = 64
+net.core.somaxconn = 4096
+net.core.default_qdisc = fq_codel
+net.ipv4.tcp_congestion_control = bbr
+net.ipv4.tcp_rmem = 4096	87380	134217728
+net.ipv4.tcp_wmem = 4096	65536	134217728
+net.ipv4.udp_mem = 134217728	134217728	268435456
+net.ipv4.ip_forward = 1
+net.ipv4.tcp_mtu_probing = 0
+net.ipv4.neigh.default.gc_thresh3 = 1024
+net.netfilter.nf_conntrack_max = 262144
+kernel.perf_event_paranoid = 4
+vm.swappiness = 60
+
+################ izvori sysctl
+-rw-r--r-- 1 root root 2209 Mar 24  2024 /etc/sysctl.conf
+
+/etc/sysctl.d/:
+total 68
+drwxr-xr-x   2 root root  4096 Oct 16 06:51 .
+drwxr-xr-x 129 root root 12288 Nov  5 06:52 ..
+-rw-r--r--   1 root root   481 Sep 26  2024 10-bufferbloat.conf
+-rw-r--r--   1 root root    77 Mar 31  2024 10-console-messages.conf
+-rw-r--r--   1 root root   490 Mar 31  2024 10-ipv6-privacy.conf
+-rw-r--r--   1 root root  1229 Mar 31  2024 10-kernel-hardening.conf
+-rw-r--r--   1 root root  1184 Mar 31  2024 10-magic-sysrq.conf
+-rw-r--r--   1 root root   164 Mar 31  2024 10-map-count.conf
+-rw-r--r--   1 root root   158 Mar 31  2024 10-network-security.conf
+-rw-r--r--   1 root root  1292 Mar 31  2024 10-ptrace.conf
+-rw-r--r--   1 root root   506 Mar 31  2024 10-zeropage.conf
+-rw-r--r--   1 root root   199 Oct 11 18:32 90-lab-bridge-nf.conf
+-rw-r--r--   1 root root  1033 Jul 12 12:39 99-network-performance-10g-realistic.conf
+-rw-r--r--   1 root root   440 Sep  5 14:44 99-network-performance.conf
+lrwxrwxrwx   1 root root    14 Oct 12 07:36 99-sysctl.conf -> ../sysctl.conf
+-rw-r--r--   1 root root   798 Mar 24  2024 README.sysctl
+# Network Performance Tuning for 10 Gbps Interface
+net.core.rmem_max = 268435456
+net.core.wmem_max = 268435456
+net.core.rmem_default = 33554432
+net.core.wmem_default = 33554432
+net.core.netdev_budget = 1000
+net.core.netdev_budget_usecs = 16000
+net.core.netdev_max_backlog = 100000
+net.core.rps_sock_flow_entries = 32768
+net.ipv4.tcp_rmem = 4096 87380 134217728
+net.ipv4.tcp_wmem = 4096 65536 134217728
+net.ipv4.tcp_congestion_control = bbr
+
+################ qdisc
+qdisc mq 0: root 
+ Sent 86888 bytes 330 pkt (dropped 0, overlimits 0 requeues 7) 
+ backlog 0b 0p requeues 7
+qdisc fq_codel 0: parent :10 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 450 bytes 5 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+17
+
+################ CPU
+governor=schedutil driver=acpi-cpufreq boost=1 min=2200000 max=3700000 smt=on
+state0 POLL latency=0 disable=0
+state1 C1 latency=1 disable=0
+state2 C2 latency=400 disable=0
+acpi_idle
+
+          (null)
+HugePages_Total:       0
+Hugepagesize:       2048 kB
+               total        used        free      shared  buff/cache   available
+Mem:            7883        4473         798           1        3220        3410
+Swap:           4095           3        4092
+
+################ OVS host
+{}
+{hostname=dev, rundir="/var/run/openvswitch", system-id="b7a9d806-1329-45ee-8a2b-316c1f3bdacc"}
+false
+"3.3.9"
+[netdev, system]
+datapath_type       : ""
+fail_mode           : secure
+flood_vlans         : []
+ipfix               : []
+mcast_snooping_enable: false
+netflow             : []
+other_config        : {}
+protocols           : []
+rstp_enable         : false
+rstp_status         : {}
+sflow               : []
+stp_enable          : false
+ingress_policing_burst: 0
+ingress_policing_kpkts_burst: 0
+ingress_policing_kpkts_rate: 0
+ingress_policing_rate: 0
+link_speed          : 10000000000
+mtu                 : 1500
+mtu_request         : []
+name                : enp5s0np0
+options             : {}
+other_config        : {}
+type                : ""
+system@ovs-system:
+  flows         : (current 0) (avg 0) (max 208857) (limit 200000)
+  dump duration : 1ms
+  ufid enabled : true
+
+  354: (keys 0)
+  355: (keys 0)
+  356: (keys 0)
+  357: (keys 0)
+  358: (keys 0)
+system@ovs-system:
+  lookups: hit:8441203728 missed:39676908 lost:0
+  flows: 0
+  masks: hit:9674123678 total:0 hit/pkt:1.14
+  cache: hit:8220567926 hit-rate:96.93%
+  caches:
+    masks-cache: size:256
+  port 0: ovs-system (internal)
+  port 1: br-tier0 (internal)
+  port 2: enp5s0np0
+  port 3: t0-ovs-2
+  port 4: t0-ovs-3
+  port 5: t0-ovs-1
+Masked set action: Yes
+Tunnel push pop: No
+Ufid: Yes
+Truncate action: Yes
+Clone action: Yes
+  lookups: hit:8441203728 missed:39676908 lost:0
+  flows: 0
+  masks: hit:9674123678 total:0 hit/pkt:1.14
+    masks-cache: size:256
+
+################ OVS tenant
+## ovs-1
+{}
+datapath_type       : ""
+fail_mode           : secure
+other_config        : {}
+ priority=100,arp actions=NORMAL
+ priority=50,ip actions=NORMAL
+ priority=0 actions=drop
+## ovs-2
+{}
+datapath_type       : ""
+fail_mode           : secure
+other_config        : {}
+ priority=100,arp actions=NORMAL
+ priority=50,ip actions=NORMAL
+ priority=0 actions=drop
+## ovs-3
+{}
+datapath_type       : ""
+fail_mode           : secure
+other_config        : {}
+ priority=100,arp actions=NORMAL
+ priority=50,ip actions=NORMAL
+ priority=0 actions=drop
+ priority=100,arp actions=NORMAL
+ priority=50,ip actions=NORMAL
+ priority=0 actions=drop
+
+################ XDP
+xdp:
+
+tc:
+
+flow_dissector:
+
+netfilter:
+
+155: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-system state UP mode DEFAULT group default qlen 1000
+    prog/xdp id 12230 
+155: enp5s0np0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdpoffload qdisc mq master ovs-system state UP mode DEFAULT group default qlen 1000
+    link/ether 00:15:4d:13:88:70 brd ff:ff:ff:ff:ff:ff promiscuity 1  allmulti 0 minmtu 68 maxmtu 9216 
+    openvswitch_slave addrgenmode eui64 numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 64 tso_max_size 65536 tso_max_segs 64 gro_max_size 65536 portname p0 switchid 00154d13886f parentbus pci parentdev 0000:05:00.0 
+    prog/xdp id 12230 
+xdp:
+enp5s0np0(155) offload id 12230
+
+tc:
+
+flow_dissector:
+
+netfilter:
+
+12230: xdp  name xdp_tenant  tag ee46b6796bdbfd44  offloaded_to enp5s0np0  gpl
+	loaded_at 2026-11-05T21:14:23+0000  uid 0
+	xlated 448B  jited 1248B  memlock 4096B  map_ids 10898,10899,10900
+	btf_id 4373
+
+################ sistemski izvori
+network-interface-optimization: enabled active
+nic-ring-buffer: enabled active
+#!/bin/bash
+MAIN_IFACE="enp5s0np0"
+TARGET_QLEN=10000
+
+# RX/TX ring buffer
+RX_MAX=$(ethtool -g $MAIN_IFACE 2>/dev/null | awk '/Pre-set maximums:/,/Current hardware/ {if (/^RX:/) {print $2; exit}}')
+TX_MAX=$(ethtool -g $MAIN_IFACE 2>/dev/null | awk '/Pre-set maximums:/,/Current hardware/ {if (/^TX:/ && !/TX push/) {print $2; exit}}')
+if [ -n "$RX_MAX" ] && [ -n "$TX_MAX" ]; then
+    ethtool -G $MAIN_IFACE rx $RX_MAX tx $TX_MAX 2>/dev/null || true
+fi
+
+# TX queue length - fizički interfejs
+ip link set $MAIN_IFACE txqueuelen $TARGET_QLEN
+
+# TX queue length - svi interfejsi u root namespace-u
+for iface in $(ip link show | grep -oP '^\d+: \K[^:@]+' | grep -v "^lo$" | grep -v "^$MAIN_IFACE$"); do
+    ip link set $iface txqueuelen $TARGET_QLEN 2>/dev/null || true
+done
+
+# TX queue length - svi interfejsi u svim namespace-ovima
+for ns in $(ip netns list 2>/dev/null | awk '{print $1}'); do
+    for iface in $(ip netns exec $ns ip link show 2>/dev/null | grep -oP '^\d+: \K[^:@]+' | grep -v "^lo$"); do
+        ip netns exec $ns ip link set $iface txqueuelen $TARGET_QLEN 2>/dev/null || true
+    done
+done
+
+# Interrupt coalescing
+ethtool -C $MAIN_IFACE rx-usecs 50 tx-usecs 50 2>/dev/null || true
+
+# Hardware offload
+ethtool -K $MAIN_IFACE gro on gso on tso on rx on tx on 2>/dev/null || true
+
+# RPS
+NUM_CPUS=$(nproc)
+CPU_MASK=$(printf '%x' $((2**NUM_CPUS - 1)))
+for rx_queue in /sys/class/net/$MAIN_IFACE/queues/rx-*/rps_cpus; do
+    [ -f "$rx_queue" ] && echo "$CPU_MASK" > $rx_queue
+done
+
+logger "Network interface optimization completed for $MAIN_IFACE"
+50-cloud-init.yaml
+network:
+  version: 2
+  ethernets:
+    eno1:
+      dhcp4: false
+      addresses:
+        - 192.168.0.59/25
+      routes:
+        - to: default
+          via: 192.168.0.1
+      nameservers:
+        addresses:
+          - 8.8.8.8
+6:PHY_IF="enp5s0np0"          # Netronome SmartNIC (nfp), 10G, direktno ka traffic-generator-u
+8:MTU=1500
+24:AGENT_INTERVAL=5            # sekundi izmedju provera (veth-ovi, portovi, pravila)
+29:SERVICES=(
+34:SERVICE_PREFIXLEN=24
+35:SERVICE_IMAGE="nicolaka/netshoot:latest"   # alati za testiranje (iperf3, tcpdump, curl...)
+36:SERVICE_CMD="iperf3 -s"                    # komanda servisa u kontejneru (podrazumevano iperf3 server)
+
+################ agent
+5:#            hosta: bridge, fail_mode, SmartNIC port i OpenFlow pravila.
+57:        hvsctl --may-exist add-br "$T0_BRIDGE" -- set-fail-mode "$T0_BRIDGE" secure
+58:        ip link set "$T0_BRIDGE" mtu "$MTU" up 2>/dev/null
+65:                ip link set "$PHY_IF" mtu "$MTU" up
+84:    ovs-vsctl --no-wait set Open_vSwitch . external_ids:lab=server-lab external_ids:hostname="$NAME"
+88:    ovs-vsctl --may-exist add-br "$BRIDGE" -- set-fail-mode "$BRIDGE" secure
+89:    ip link set "$BRIDGE" mtu "$MTU" up
+102:    nsenter -t 1 -n ip link set "$T0_VETH" mtu "$MTU" up
+104:    ip link set uplink0 mtu "$MTU" up
+129:        nsenter -t "$pid" -n ip link set eth0 mtu "$MTU" up
+130:        ip link set "$sv" mtu "$MTU" up
+
+################ traffic generator
+5.15.0-198-generic
+CPU(s):                                  4
+Model name:                              Intel(R) Core(TM) i3-9100F CPU @ 3.60GHz
+5:PHY_IF="enp1s0"            # Mellanox ConnectX (mlx4_en), 10G
+7:MTU=1500
+10:TREX_VERSION="v3.06"
+11:TREX_IMAGE="trex-lab:${TREX_VERSION}"
+17:TREX_IPS=("10.10.1.11" "10.10.2.11" "10.10.3.11")
+18:TREX_PREFIXLEN=24
+24:TREX_DEST_IPS=("10.10.1.101" "10.10.2.101" "10.10.3.101")   # trex1->svc1, trex2->svc2, trex3->svc3
+28:TREX_CORES=(1 2 3)                            # DP jezgro po kontejneru
+29:TREX_RX_CORES=(2 3 1)                         # RX/latency jezgro po kontejneru
+34:TREX_RPC_BASE=4501
+39:HUGEPAGES_2M=0
+40:TREX_MEM_MB=1024           # limit_memory po kontejneru
+driver: mlx4_en
+version: 4.0-0
+firmware-version: 2.9.1000
+expansion-rom-version: 
+Ring parameters for enp1s0:;Pre-set maximums:;RX: 8192;RX Mini: n/a;RX Jumbo: n/a;TX: 8192;Current hardware settings:;RX: 1024;RX Mini: n/a;RX Jumbo: n/a;TX: 1024;
+Channel parameters for enp1s0:;Pre-set maximums:;RX: 4;TX: 4;Other: n/a;Combined: n/a;Current hardware settings:;RX: 4;TX: 4;Other: n/a;Combined: n/a;
+Adaptive RX: on  TX: n/a
+rx-usecs: 16
+tx-usecs: 16
+rx-checksumming: on
+tx-checksumming: on
+tcp-segmentation-offload: on
+generic-receive-offload: on
+hw-tc-offload: off [fixed]
+standalone
+enp1s0
+veth-trex1
+veth-trex2
+veth-trex3
+- version: 2
+  port_limit: 2
+  prefix: trex1
+  limit_memory: 1024
+  interfaces: ['--vdev=net_af_packet0,iface=eth1', 'dummy']
+  port_info:
+    - ip: 10.10.1.11
+      default_gw: 10.10.1.101   # server (direktna veza, nije gateway)
+    - ip: 169.254.0.1
+      default_gw: 169.254.0.2
+  platform:
+    master_thread_id: 0
+    latency_thread_id: 2
+    dual_if:
+      - socket: 0
+        threads: [1]
+/trex1 cpuset= ["TREX_NAME=trex1","TREX_MEM_MB=1024","PHY_IF=enp1s0","TREX_IP=10.10.1.11","TREX_DEST_IP=10.10.1.101","TREX_CORE=1","TREX_RX_CORE=2","OVS_BRIDGE=br-trex","HOST_VETH=veth-trex1","MTU=1500","PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/
+powersave
+3: enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq master ovs-system state UP mode DEFAULT group d
