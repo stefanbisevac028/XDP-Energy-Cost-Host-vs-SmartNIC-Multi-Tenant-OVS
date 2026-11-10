@@ -4,6 +4,8 @@ Raw measurements, XDP program, patched Netronome `nfp` driver and analysis scrip
 
 Comments and file names in the scripts are in Serbian.
 
+    git clone https://github.com/stefanbisevac028/XDP-Energy-Cost-Host-vs-SmartNIC-Multi-Tenant-OVS.git
+
 ## Repository layout
 
 | Path | Content |
