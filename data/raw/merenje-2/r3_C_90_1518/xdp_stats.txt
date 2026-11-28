@@ -1,5 +1,0 @@
-### 3t_5g_1518 start 1794137521.857679981
-### 3t_5g_1518 end 1794137617.407058990
-tenant 1 pass_pkts 824546 pass_bytes 1248362644 drop_pkts 7410131 drop_bytes 11218938334
-tenant 2 pass_pkts 823581 pass_bytes 1246901634 drop_pkts 7411096 drop_bytes 11220399344
-tenant 3 pass_pkts 825030 pass_bytes 1249095420 drop_pkts 7409647 drop_bytes 11218205558

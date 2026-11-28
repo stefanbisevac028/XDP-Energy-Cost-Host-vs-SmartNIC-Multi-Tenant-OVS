@@ -1,1 +1,0 @@
-{"step":"smoke3","r":{"src": "10.10.1.11", "dst": "10.10.1.101", "target_mbps": 1000.0, "duration_s": 3.0, "frame_bytes": 1518, "t_start": 1793913106.1620073, "t_end": 1793913109.4867795, "elapsed_s": 3.325, "opackets": 247036, "obytes": 375000648, "oerrors": 0, "ipackets": 0, "ibytes": 0, "ierrors": 0, "avg_tx_mbps_obytes": 902.32, "avg_tx_pps": 74301.6}}

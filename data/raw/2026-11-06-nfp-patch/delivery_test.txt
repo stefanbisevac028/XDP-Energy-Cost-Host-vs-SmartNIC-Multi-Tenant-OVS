@@ -1,4 +1,0 @@
-bez_programa poslato=164691 svc1=164693 t0_drop=0 tls=0
-native poslato=164691 svc1=164692 t0_drop=0 tls=0
-offload poslato=164691 svc1=164693 t0_drop=0 tls=0
-tenant 1 pass_pkts 164691 pass_bytes 249342174 drop_pkts 0 drop_bytes 0

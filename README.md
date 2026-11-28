@@ -1,94 +1,65 @@
 # XDP-Energy-Cost-Host-vs-SmartNIC-Multi-Tenant-OVS
 
-Raw measurements, XDP program, patched Netronome `nfp` driver and analysis scripts for phase 1 of the study on MPC-based placement of per-tenant packet processing between the host and a SmartNIC. Phase 1 measures the same per-tenant XDP program in three places: **A** generic XDP (kernel stack), **B** native XDP (`nfp` driver) and **C** XDP offload (Netronome NFP), against a run without a program, with three tenants and per-tenant drop ratios of 0–100 %.
+Measurement data from the three-tenant campaign of 27/28 November 2026: the same per-tenant XDP program in three places (generic XDP in the kernel, native XDP in the `nfp` driver, XDP offload on a Netronome NFP SmartNIC), with the same drop ratio of 0, 10, ..., 100 % for all three tenants, at 64 B and 1400 B frames. The dataset is meant for building an MPC controller that places packet processing between the host and the SmartNIC.
 
-Comments and file names in the scripts are in Serbian.
+The full plan, figures and conclusions are in [`docs/plan-i-rezultati-merenja.pdf`](docs/plan-i-rezultati-merenja.pdf) (Serbian). File names and column names are in Serbian.
 
     git clone https://github.com/stefanbisevac028/XDP-Energy-Cost-Host-vs-SmartNIC-Multi-Tenant-OVS.git
 
-## Repository layout
+## Setup
+
+| | |
+|---|---|
+| Server | Linux bridge `main-bridge` on a Netronome NFP (`enp5s0np0`, firmware `bpf-2.0.6.124`, patched `nfp.ko`), tenants svc1 (10.10.10.101), svc2 (10.10.10.102), svc3 (10.10.10.103) in containers; one RX queue and one core (CPU0) for networking |
+| XDP program | classifies by destination IP and drops the configured percentage per tenant; modes `kernel` (generic), `driver` (native), `offload` |
+| Generator | one TRex instance (`trex1`, one port), one UDP flow per tenant, direct 10G link |
+
+## Protocol of one measurement
+
+1. Switch the processing place and set the drop ratio (same for all tenants).
+2. 60 s pause without traffic (recorded).
+3. Traffic: the generator sends a 60 s flow to each service; svc1 starts at 0 s, svc2 at 10 s, svc3 at 20 s (80 s in total). Each flow ramps up by 10 kpps every 5 s to 100 kpps and stays there. The total peaks at 280 kpps at 55-60 s, above the single-core saturation (about 205-240 kpps).
+
+11 drop levels x 3 places = 33 measurements per frame size, 66 in total.
+
+## Layout
 
 | Path | Content |
 |---|---|
-| `xdp/` | XDP program `xdp_tenant.c`, `Makefile`, `xdpctl.sh` (attach generic/native/offload, per-tenant drop policy, counters, detach) |
-| `nfp-patch/` | driver fix `nfp-tls-rx-flag.patch`, patched driver source `src/nfp/`, root-cause analysis, rollback script |
-| `firmware/` | scripts that select the NFP `bpf` firmware (the firmware itself is not included) |
-| `infra/` | server topology (`up.sh`, `verify.sh`, `down.sh`, `lab.env`), measurement profile (`PROFILE.md`), source of the OVS container image (`ovs-image/`) |
-| `scripts/merenje/` | measurement series drivers (`run_merenje-1.sh`, `run_merenje-2.sh`, `run_step.sh`) and 1 Hz samplers (`sampler3.py`, `sampler4.py`) |
-| `scripts/generator/` | TRex scripts run inside the generator containers (`trex_bw.py`, `stop_trex.py`, `trex_udp.py`); `trex-lab/` sets up the generator (image, OVS bridge, containers) |
-| `scripts/analiza/` | per-point analysis, aggregation, final datasets, tables and figures |
-| `serije-merenja/` | parameters (`PARAMETRI.md`) and scripts of each measurement series |
-| `data/raw/` | raw data per series (1 Hz CSV, TRex JSON, ethtool and XDP counters, logs) |
-| `data/obradjeno/` | per-series processed results (`rezultati.csv`, `agregat.csv`) |
-| `data/final/` | final datasets F1 and F2 (see `data/final/README.md`) |
-| `hw/` | hardware inventory and configuration dump of the server (serial numbers removed) |
+| `data/tenanti-64B/`, `data/tenanti-1400B/` | one campaign each, split per measurement: `<level>/<place>/` with `level` = `000_baseline`, `010_odbacivanje` ... `100_odbacivanje` and `place` = `1_kernel`, `2_drajver` (native), `3_kartica` (offload) |
+| `.../<level>/<place>/server.csv` | server, 1 row per second from the start of the pause to the end of traffic (~144 s, 175 columns) |
+| `.../<level>/<place>/generator.jsonl` | generator: `event` rows (start/stop per tenant) and 1 row per second with `svcN_target_pps`, `target_pps`, `trex_pps`, `wire_tx_pps` (~81 s) |
+| `.../<level>/<place>/vreme.json` | epoch times: pause start, traffic start, end |
+| `data/tenanti-*/README.md`, `parametri.json`, `events.jsonl`, `meta.json` | campaign parameters, all events, system snapshot (kernel, NIC firmware, rings, coalescing) |
+| `data/raw/tenanti-64B/`, `data/raw/tenanti-1400B/` | the whole recording of each campaign (`samples.csv`, `events.jsonl`, `meta.json`, `sampler.log`) |
+| `results/` | tables behind the figures in the PDF: `*_nivoi.dat` (per drop level, means in the saturation window 45-60 s and over the traffic 0-80 s), `*_tok_*.dat` (time series at 0, 30, 60 %), `*_tenanti.dat`, `*_pocetak.dat`, `*_generator.dat` (generator dips) |
+| `docs/plan-i-rezultati-merenja.pdf` | plan, results and conclusions |
 
-Overview of all series and their validity: `data/README.md`.
+## Main columns in `server.csv`
 
-## Platform
+| Column | Meaning |
+|---|---|
+| `t_epoch`, `mode`, `policy_drop_pct` | time, processing place, drop ratio |
+| `wire_rx_pps` | packets that reached the server NIC |
+| `svc_rx_all_pps`, `svcN_rx_pps` | packets delivered to all tenants / to tenant N |
+| `drop_xdp_all_pps`, `xdp_svcN_drop_pps` | dropped on purpose by the XDP program |
+| `drop_nic_pps`, `drop_host_all_pps`, `drop_all_pps`, `drop_rate_all_pct` | NIC ring drops, kernel/veth drops, all drops, drop rate |
+| `busy_cpu0_pct`, `pkt_cpu0_pct`, `busy_total_pct` | real core utilisation (APERF/MPERF) and the packet-processing part |
+| `cpu_pkg_W`, `cpu_core_W` | CPU package and core power (RAPL) |
+| `nic_W`, `nic_temp_C` | NFP power and temperature (hwmon) |
+| `tdie_C`, `freq_mean_MHz` | CPU temperature (k10temp) and mean frequency |
+| `*_total` | raw counters, so rates can be recomputed |
 
-| | Server | Traffic generator |
-|---|---|---|
-| CPU, RAM | AMD Ryzen 7 2700X (8 cores / 16 threads), 7.7 GiB | Intel Core i3-9100F (4 cores) |
-| NIC | Netronome Agilio CX 2x10GbE (AMDA0099-0001), `nfp` driver | Mellanox ConnectX EN 10GigE (MT26448), `mlx4_en` |
-| OS | Ubuntu 24.04.4 LTS, kernel 6.8.0-142-generic | Ubuntu 22.04.5 LTS, kernel 5.15.0-198-generic |
-| Software | clang 18.1.3, bpftool 7.4.0, gcc 13.3.0, Open vSwitch 3.3.9, Docker 29.1.3, Python 3.12.3, matplotlib 3.6.3 | TRex v3.06 (af_packet) in Docker, Open vSwitch 2.17.12 |
+Columns without a tenant suffix (`svc_rx_pps`, `drop_xdp_pps`, `drop_pps` ...) refer to svc1 only; the per-tenant and `_all` columns are at the end of each row.
 
-Direct 10 Gb/s link. Server: `enp5s0np0` → OVS `br-tier0` → veth → per-tenant OVS `ovs-N` → `svcN` (10.10.N.101/24), N = 1..3. Generator: `trexN` (10.10.N.11) → veth → OVS `br-trex` → `enp1s0`.
+## Known limitations
 
-Measurement profile: 4 RX queues, rings 4096, RPS off, IRQ `rxtx-N` on CPU N, fixed coalescing 50 µs / 64 frames (`infra/PROFILE.md`).
-
-## Reproducing the datasets, tables and figures (no hardware needed)
-
-Requires Python 3 and matplotlib. From the repository root:
-
-    python3 scripts/analiza/gubici_jedan_tok.py . data/obradjeno/2026-11-06-nfp-patch/gubici_jedan_tok.csv
-    python3 scripts/analiza/final_dataset.py .                       # data/final/*.csv
-    python3 scripts/analiza/tabele_f1.py .                           # results/tables/tabele_f1.tex
-    python3 scripts/analiza/grafici_f1.py data/final/F1_agregat.csv  # results/figures/
-    python3 scripts/analiza/fig_f1.py data/final/F1_agregat.csv      # results/figures/
-    python3 scripts/analiza/grafici_stari.py .                       # results/figures/
-
-Per-point results are computed from raw data with `scripts/analiza/analyze_point.py` (merenje-1) and `analyze_point4.py` (merenje-2), e.g.
-
-    python3 scripts/analiza/analyze_point4.py data/raw/merenje-2/r1_B_25_1518 r1_B 25 1518
-
-## Building the XDP program
-
-    cd xdp && make        # clang -O2 -g -target bpf -I/usr/include/$(uname -m)-linux-gnu
-
-## Patched `nfp` driver
-
-The offload variant C with `XDP_PASS` needs a one-line fix in the `nfp` RX path (`nfp-patch/NFP-TLS-uzrok.md`). The patched source is in `nfp-patch/src/nfp/` (Ubuntu tag `Ubuntu-6.8.0-142.142`):
-
-    cd nfp-patch/src/nfp && make -C /lib/modules/$(uname -r)/build M=$PWD modules
-
-Module used in the measurements: kernel 6.8.0-142-generic, `srcversion` `DF25530EE3653E76DB075B3`, `nfp.ko` md5 `0e2d9d0388f63a990286b110b8ab978a`. The module is loaded only temporarily and replaced by the original afterwards (`nfp-patch/rollback-nfp.sh`).
-
-## NIC firmware
-
-Unmodified `bpf-2.0.6.124` from the Ubuntu package `linux-firmware` 20240318.git3b128b60-0ubuntu2.27: `/lib/firmware/netronome/bpf/nic_AMDA0099-0001_2x10.nffw.zst`, sha256 `be970e76ed1b81c0f5131ca7472d57abe169d7db4d4f2ff5e0e16e8df427815e`. It is selected with `firmware/use-bpf-firmware.sh` (symlink `pci-0000:05:00.0.nffw.zst`). The firmware is not redistributed here (Netronome Agilio firmware license).
-
-## Traffic generator
-
-TRex: project and source https://github.com/cisco-system-traffic-generator/trex-core (Cisco, TRex server under Apache-2.0 per the `LICENSE` file), version **v3.06** (tag `v3.06`, commit `46be64bedbe9d505dfb55099c38119d6e86267ca`). Binary archive used in this work: `https://trex-tgn.cisco.com/trex/release/v3.06.tar.gz`, md5 `5bf6f0b04ae846159f918e01943c0dfb` (official TRex release download, not included here).
-
-`scripts/generator/trex-lab/` is the generator setup (run as root on the generator): `1 - Installation/install.sh` downloads that archive (if missing) and builds the image `trex-lab:v3.06`, `2 - Setup Lab/setup.sh` creates the OVS bridge `br-trex` with the 10G port, and `3 - Start Lab/start.sh` starts `trex1`–`trex3` (addresses and cores in `lab.env`). After `start.sh`, copy the traffic scripts into the containers:
-
-    for n in 1 2 3; do docker cp scripts/generator/trex_bw.py trex$n:/opt/trex/; docker cp scripts/generator/trex_udp.py trex$n:/opt/trex/; done
-
-## Running measurements (hardware needed)
-
-    infra/up.sh && infra/verify.sh
-    scripts/merenje/test_sampler4.sh
-    cd scripts/merenje && tmux new -d -s merenje2 ./run_merenje-2.sh
-
-The server topology uses the Docker images `server-lab/ovs:latest` (built from `infra/ovs-image/`) and `nicolaka/netshoot:latest`:
-
-    docker build -t server-lab/ovs:latest infra/ovs-image
-
-The generator is reached over SSH (`TG`, `KEY` environment variables in `scripts/merenje/run_step.sh`). `run_merenje-1.sh` and the scripts in `serije-merenja/` are kept as they were run and use the paths of an earlier working folder.
+- One run per combination, no repetitions.
+- The generator (TRex with `af_packet`) occasionally sends less than 90 % of the target for a few seconds (on average 4 of 78 s per measurement, at all rates). Use `wire_rx_pps` as the real input.
+- Power is CPU package (RAPL) and NIC (hwmon); wall power was not measured.
 
 ## License
 
-Code: MIT (`LICENSE`). Data (`data/`, `hw/`): CC BY 4.0. `xdp/xdp_tenant.c`: GPL-2.0. Patched `nfp` driver (`nfp-patch/src/`, patch): GPL-2.0-only OR BSD-2-Clause, as upstream. Overview in `LICENSE.md`.
+Data in `data/` and `results/`: CC BY 4.0 (`data/LICENSE`). Everything else: MIT (`LICENSE`).
+
+The earlier content of this repository (phase 1 with OVS, scripts, driver patch) is still available in the git history (commit `78a57c3`).

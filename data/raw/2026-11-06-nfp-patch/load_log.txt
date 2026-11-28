@@ -1,7 +1,0 @@
-Fri Nov  6 05:46:50 PM UTC 2026
-orig srcversion 06DC3CE26F4C3B51CE3F8DD
-novi srcversion DF25530EE3653E76DB075B3
-taint pre 0
-ucitan srcversion DF25530EE3653E76DB075B3
-taint posle 12288
-firmware-version: 0.0.3.5 0.22 bpf-2.0.6.124 ebpf

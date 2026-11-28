@@ -1,24 +1,3 @@
-# generated outputs
-results/
+.DS_Store
 __pycache__/
 *.pyc
-*.o
-*.ko
-*.pdf
-# kernel module build files in nfp-patch/src
-nfp-patch/src/**/*.cmd
-nfp-patch/src/**/*.mod
-nfp-patch/src/**/*.mod.c
-nfp-patch/src/**/*.mod.o
-nfp-patch/src/**/modules.order
-nfp-patch/src/**/Module.symvers
-nfp-patch/src/**/.*.d
-# NIC firmware (not redistributed)
-*.nffw
-*.nffw.zst
-# backups and editor files
-*.pre-*
-*.bak*
-*.swp
-*~
-.DS_Store
